@@ -58,11 +58,26 @@ try {
     const noNum = name.replace(/\s+\d+$/, '').trim();
     return [...new Set([name, `${name} (uncharged)`, `${name} (empty)`, bare, `${bare} (uncharged)`, `${bare} (empty)`, noNum])];
   };
+  // Untradeable items that give tradeable parts back when reverted (per the OSRS Wiki):
+  // valued at what reverting returns.
+  const PARTS = {
+    'Avernic treads (pr)(et)': ['Avernic treads', 'Primordial boots', 'Eternal boots'],
+    'Emberlight': ['Tormented synapse'],
+    'Scorching bow': ['Tormented synapse'],
+  };
   const items = {};
   const unpriced = [];
   for (const b of bank.items) {
     if (b.id === 995) continue;
     let m = byId.get(b.id), via;
+    const parts = PARTS[b.name]?.map((n) => byName.get(n.toLowerCase())).map((x) => (x && priced(x) ? x : null));
+    if ((!m || !priced(m)) && parts && parts.every(Boolean)) {
+      const sum = (k) => parts.reduce((t, x) => t + (int(priced(x)[k]) ?? int(priced(x).high ?? priced(x).low) ?? 0), 0);
+      via = parts.map((x) => x.name).join(' + ');
+      console.log(`  ${b.name} -> valued as parts: ${via}`);
+      items[b.id] = { name: b.name.slice(0, 80), high: sum('high'), low: sum('low'), highalch: null, via: via.slice(0, 80) };
+      continue;
+    }
     if (!m || !priced(m)) {
       const alt = fallbacks(b.name).map((n) => byName.get(n.toLowerCase())).find((x) => x && priced(x));
       if (alt) { m = alt; via = alt.name; console.log(`  ${b.name} -> priced as "${alt.name}" (${alt.id})`); }
