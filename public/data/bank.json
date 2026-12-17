@@ -1,0 +1,835 @@
+{
+ "asOf": "2026-12-17",
+ "items": [
+  {
+   "id": 3144,
+   "name": "Cooked karambwan",
+   "qty": 323
+  },
+  {
+   "id": 385,
+   "name": "Shark",
+   "qty": 919
+  },
+  {
+   "id": 6705,
+   "name": "Potato with cheese",
+   "qty": 447
+  },
+  {
+   "id": 7218,
+   "name": "Summer pie",
+   "qty": 110
+  },
+  {
+   "id": 7492,
+   "name": "Yellow spice (4)",
+   "qty": 30
+  },
+  {
+   "id": 7480,
+   "name": "Red spice (4)",
+   "qty": 33
+  },
+  {
+   "id": 7484,
+   "name": "Orange spice (4)",
+   "qty": 4
+  },
+  {
+   "id": 7488,
+   "name": "Brown spice (4)",
+   "qty": 29
+  },
+  {
+   "id": 2434,
+   "name": "Prayer potion(4)",
+   "qty": 104
+  },
+  {
+   "id": 23733,
+   "name": "Divine ranging potion(4)",
+   "qty": 6
+  },
+  {
+   "id": 23685,
+   "name": "Divine super combat potion(4)",
+   "qty": 6
+  },
+  {
+   "id": 12934,
+   "name": "Zulrah's scales",
+   "qty": 1687
+  },
+  {
+   "id": 27235,
+   "name": "Masori mask (f)",
+   "qty": 1
+  },
+  {
+   "id": 27238,
+   "name": "Masori body (f)",
+   "qty": 1
+  },
+  {
+   "id": 27241,
+   "name": "Masori chaps (f)",
+   "qty": 1
+  },
+  {
+   "id": 22109,
+   "name": "Ava's assembler",
+   "qty": 1
+  },
+  {
+   "id": 26235,
+   "name": "Zaryte vambraces",
+   "qty": 1
+  },
+  {
+   "id": 28310,
+   "name": "Venator ring",
+   "qty": 1
+  },
+  {
+   "id": 19547,
+   "name": "Necklace of anguish",
+   "qty": 1
+  },
+  {
+   "id": 31095,
+   "name": "Avernic treads (pr)(et)",
+   "qty": 1
+  },
+  {
+   "id": 26382,
+   "name": "Torva full helm",
+   "qty": 1
+  },
+  {
+   "id": 26384,
+   "name": "Torva platebody",
+   "qty": 1
+  },
+  {
+   "id": 26386,
+   "name": "Torva platelegs",
+   "qty": 1
+  },
+  {
+   "id": 6570,
+   "name": "Fire cape",
+   "qty": 1
+  },
+  {
+   "id": 22981,
+   "name": "Ferocious gloves",
+   "qty": 1
+  },
+  {
+   "id": 28307,
+   "name": "Ultor ring",
+   "qty": 1
+  },
+  {
+   "id": 29801,
+   "name": "Amulet of rancour",
+   "qty": 1
+  },
+  {
+   "id": 22322,
+   "name": "Avernic defender",
+   "qty": 1
+  },
+  {
+   "id": 21018,
+   "name": "Ancestral hat",
+   "qty": 1
+  },
+  {
+   "id": 21021,
+   "name": "Ancestral robe top",
+   "qty": 1
+  },
+  {
+   "id": 21024,
+   "name": "Ancestral robe bottom",
+   "qty": 1
+  },
+  {
+   "id": 21791,
+   "name": "Imbued Saradomin cape",
+   "qty": 1
+  },
+  {
+   "id": 31106,
+   "name": "Confliction gauntlets",
+   "qty": 1
+  },
+  {
+   "id": 28313,
+   "name": "Magus ring",
+   "qty": 1
+  },
+  {
+   "id": 12002,
+   "name": "Occult necklace",
+   "qty": 1
+  },
+  {
+   "id": 25985,
+   "name": "Elidinis' ward",
+   "qty": 1
+  },
+  {
+   "id": 33068,
+   "name": "Hooded slayer helmet (i)",
+   "qty": 1
+  },
+  {
+   "id": 4940,
+   "name": "Karil's leathertop 100",
+   "qty": 1
+  },
+  {
+   "id": 4946,
+   "name": "Karil's leatherskirt 100",
+   "qty": 1
+  },
+  {
+   "id": 21795,
+   "name": "Imbued Zamorak cape",
+   "qty": 1
+  },
+  {
+   "id": 7462,
+   "name": "Barrows gloves",
+   "qty": 1
+  },
+  {
+   "id": 22945,
+   "name": "Rada's blessing 3",
+   "qty": 1
+  },
+  {
+   "id": 12018,
+   "name": "Salve amulet(ei)",
+   "qty": 1
+  },
+  {
+   "id": 25930,
+   "name": "Ghommal's hilt 3",
+   "qty": 1
+  },
+  {
+   "id": 4151,
+   "name": "Abyssal whip",
+   "qty": 1
+  },
+  {
+   "id": 29589,
+   "name": "Emberlight",
+   "qty": 1
+  },
+  {
+   "id": 28792,
+   "name": "Bone mace",
+   "qty": 1
+  },
+  {
+   "id": 29591,
+   "name": "Scorching bow",
+   "qty": 1
+  },
+  {
+   "id": 4170,
+   "name": "Slayer's staff",
+   "qty": 1
+  },
+  {
+   "id": 11787,
+   "name": "Steam battlestaff",
+   "qty": 1
+  },
+  {
+   "id": 31113,
+   "name": "Eye of Ayak",
+   "qty": 1
+  },
+  {
+   "id": 27624,
+   "name": "Ancient sceptre",
+   "qty": 1
+  },
+  {
+   "id": 26219,
+   "name": "Osmumten's fang",
+   "qty": 1
+  },
+  {
+   "id": 23987,
+   "name": "Crystal halberd",
+   "qty": 1
+  },
+  {
+   "id": 12797,
+   "name": "Dragon pickaxe",
+   "qty": 1
+  },
+  {
+   "id": 12926,
+   "name": "Toxic blowpipe",
+   "qty": 1
+  },
+  {
+   "id": 22398,
+   "name": "Ivandis flail",
+   "qty": 1
+  },
+  {
+   "id": 28217,
+   "name": "Dragon felling axe",
+   "qty": 1
+  },
+  {
+   "id": 25818,
+   "name": "Book of the Dead",
+   "qty": 1
+  },
+  {
+   "id": 12791,
+   "name": "Rune pouch",
+   "qty": 1
+  },
+  {
+   "id": 564,
+   "name": "Cosmic rune",
+   "qty": 1988
+  },
+  {
+   "id": 556,
+   "name": "Air rune",
+   "qty": 32175
+  },
+  {
+   "id": 557,
+   "name": "Earth rune",
+   "qty": 13795
+  },
+  {
+   "id": 554,
+   "name": "Fire rune",
+   "qty": 19756
+  },
+  {
+   "id": 561,
+   "name": "Nature rune",
+   "qty": 993
+  },
+  {
+   "id": 9075,
+   "name": "Astral rune",
+   "qty": 2449
+  },
+  {
+   "id": 563,
+   "name": "Law rune",
+   "qty": 2446
+  },
+  {
+   "id": 562,
+   "name": "Chaos rune",
+   "qty": 1000
+  },
+  {
+   "id": 560,
+   "name": "Death rune",
+   "qty": 920
+  },
+  {
+   "id": 565,
+   "name": "Blood rune",
+   "qty": 352
+  },
+  {
+   "id": 566,
+   "name": "Soul rune",
+   "qty": 212
+  },
+  {
+   "id": 555,
+   "name": "Water rune",
+   "qty": 14243
+  },
+  {
+   "id": 21326,
+   "name": "Amethyst arrow",
+   "qty": 1082
+  },
+  {
+   "id": 25849,
+   "name": "Amethyst dart",
+   "qty": 717
+  },
+  {
+   "id": 9084,
+   "name": "Lunar staff",
+   "qty": 1
+  },
+  {
+   "id": 21276,
+   "name": "Skull sceptre (i)",
+   "qty": 1
+  },
+  {
+   "id": 21177,
+   "name": "Expeditious bracelet",
+   "qty": 1
+  },
+  {
+   "id": 11866,
+   "name": "Slayer ring (8)",
+   "qty": 3
+  },
+  {
+   "id": 11868,
+   "name": "Slayer ring (6)",
+   "qty": 1
+  },
+  {
+   "id": 4251,
+   "name": "Ectophial",
+   "qty": 1
+  },
+  {
+   "id": 19564,
+   "name": "Royal seed pod",
+   "qty": 1
+  },
+  {
+   "id": 13102,
+   "name": "Teleport crystal (5)",
+   "qty": 1
+  },
+  {
+   "id": 25781,
+   "name": "Ash sanctifier",
+   "qty": 1
+  },
+  {
+   "id": 6465,
+   "name": "Ring of Charos(a)",
+   "qty": 1
+  },
+  {
+   "id": 22400,
+   "name": "Drakan's medallion",
+   "qty": 1
+  },
+  {
+   "id": 22986,
+   "name": "Bonecrusher necklace",
+   "qty": 1
+  },
+  {
+   "id": 552,
+   "name": "Ghostspeak amulet",
+   "qty": 1
+  },
+  {
+   "id": 29893,
+   "name": "Pendant of Ates",
+   "qty": 1
+  },
+  {
+   "id": 28327,
+   "name": "Ring of shadows",
+   "qty": 1
+  },
+  {
+   "id": 30638,
+   "name": "Giantsoul amulet",
+   "qty": 1
+  },
+  {
+   "id": 22081,
+   "name": "Locator orb",
+   "qty": 1
+  },
+  {
+   "id": 1580,
+   "name": "Ice gloves",
+   "qty": 1
+  },
+  {
+   "id": 776,
+   "name": "Goldsmith gauntlets",
+   "qty": 1
+  },
+  {
+   "id": 11140,
+   "name": "Karamja gloves 3",
+   "qty": 1
+  },
+  {
+   "id": 10941,
+   "name": "Lumberjack hat",
+   "qty": 1
+  },
+  {
+   "id": 10939,
+   "name": "Lumberjack top",
+   "qty": 1
+  },
+  {
+   "id": 10940,
+   "name": "Lumberjack legs",
+   "qty": 1
+  },
+  {
+   "id": 10933,
+   "name": "Lumberjack boots",
+   "qty": 1
+  },
+  {
+   "id": 952,
+   "name": "Spade",
+   "qty": 1
+  },
+  {
+   "id": 2347,
+   "name": "Hammer",
+   "qty": 1
+  },
+  {
+   "id": 5335,
+   "name": "Watering can(3)",
+   "qty": 1
+  },
+  {
+   "id": 946,
+   "name": "Knife",
+   "qty": 1
+  },
+  {
+   "id": 31807,
+   "name": "Crowbar",
+   "qty": 1
+  },
+  {
+   "id": 590,
+   "name": "Tinderbox",
+   "qty": 1
+  },
+  {
+   "id": 9625,
+   "name": "Crystal saw",
+   "qty": 1
+  },
+  {
+   "id": 5325,
+   "name": "Gardening trowel",
+   "qty": 1
+  },
+  {
+   "id": 1755,
+   "name": "Chisel",
+   "qty": 1
+  },
+  {
+   "id": 954,
+   "name": "Rope",
+   "qty": 1
+  },
+  {
+   "id": 4702,
+   "name": "Sapphire lantern",
+   "qty": 1
+  },
+  {
+   "id": 722,
+   "name": "Blessed gold bowl",
+   "qty": 1
+  },
+  {
+   "id": 29920,
+   "name": "Costume needle",
+   "qty": 1
+  },
+  {
+   "id": 33091,
+   "name": "Bottomless milk bucket (empty)",
+   "qty": 1
+  },
+  {
+   "id": 5341,
+   "name": "Rake",
+   "qty": 1
+  },
+  {
+   "id": 24738,
+   "name": "Strange old lockpick",
+   "qty": 1
+  },
+  {
+   "id": 7409,
+   "name": "Magic secateurs",
+   "qty": 1
+  },
+  {
+   "id": 22997,
+   "name": "Bottomless compost bucket",
+   "qty": 1
+  },
+  {
+   "id": 22875,
+   "name": "Hespori seed",
+   "qty": 2
+  },
+  {
+   "id": 6306,
+   "name": "Trading sticks",
+   "qty": 27
+  },
+  {
+   "id": 22885,
+   "name": "Kronos seed",
+   "qty": 16
+  },
+  {
+   "id": 22883,
+   "name": "Iasor seed",
+   "qty": 13
+  },
+  {
+   "id": 22881,
+   "name": "Attas seed",
+   "qty": 17
+  },
+  {
+   "id": 5317,
+   "name": "Spirit seed",
+   "qty": 8
+  },
+  {
+   "id": 5354,
+   "name": "Filled plant pot",
+   "qty": 11908
+  },
+  {
+   "id": 30007,
+   "name": "Aga paste",
+   "qty": 1280
+  },
+  {
+   "id": 30005,
+   "name": "Mox paste",
+   "qty": 1200
+  },
+  {
+   "id": 30009,
+   "name": "Lye paste",
+   "qty": 1392
+  },
+  {
+   "id": 6529,
+   "name": "Tokkul",
+   "qty": 25488
+  },
+  {
+   "id": 12012,
+   "name": "Golden nugget",
+   "qty": 29
+  },
+  {
+   "id": 29381,
+   "name": "Blessed bone shards",
+   "qty": 2774
+  },
+  {
+   "id": 21726,
+   "name": "Granite dust",
+   "qty": 1160
+  },
+  {
+   "id": 11849,
+   "name": "Mark of Grace",
+   "qty": 2
+  },
+  {
+   "id": 29325,
+   "name": "House keys",
+   "qty": 19
+  },
+  {
+   "id": 29378,
+   "name": "Sun-kissed bones",
+   "qty": 1074
+  },
+  {
+   "id": 25588,
+   "name": "Spirit flakes",
+   "qty": 273
+  },
+  {
+   "id": 23962,
+   "name": "Crystal shard",
+   "qty": 7
+  },
+  {
+   "id": 4278,
+   "name": "Ecto-token",
+   "qty": 25
+  },
+  {
+   "id": 30105,
+   "name": "Tooth half of key",
+   "qty": 5
+  },
+  {
+   "id": 7977,
+   "name": "Basilisk head",
+   "qty": 1
+  },
+  {
+   "id": 23077,
+   "name": "Alchemical hydra heads",
+   "qty": 3
+  },
+  {
+   "id": 29788,
+   "name": "Araxyte head",
+   "qty": 3
+  },
+  {
+   "id": 7979,
+   "name": "Abyssal head",
+   "qty": 3
+  },
+  {
+   "id": 21907,
+   "name": "Vorkath's head",
+   "qty": 7
+  },
+  {
+   "id": 33133,
+   "name": "Pristine spider silk",
+   "qty": 3
+  },
+  {
+   "id": 25846,
+   "name": "Blue egg sac",
+   "qty": 1
+  },
+  {
+   "id": 29781,
+   "name": "Coagulated venom",
+   "qty": 1
+  },
+  {
+   "id": 27643,
+   "name": "Charged ice",
+   "qty": 1
+  },
+  {
+   "id": 25547,
+   "name": "Star fragment",
+   "qty": 1
+  },
+  {
+   "id": 19679,
+   "name": "Dark totem base",
+   "qty": 1
+  },
+  {
+   "id": 19685,
+   "name": "Dark totem",
+   "qty": 1
+  },
+  {
+   "id": 33382,
+   "name": "Immaculate mole skin",
+   "qty": 1
+  },
+  {
+   "id": 33390,
+   "name": "Gem tote",
+   "qty": 1
+  },
+  {
+   "id": 22586,
+   "name": "Looting bag",
+   "qty": 1
+  },
+  {
+   "id": 5510,
+   "name": "Medium pouch",
+   "qty": 1
+  },
+  {
+   "id": 27627,
+   "name": "Ancient icon",
+   "qty": 1
+  },
+  {
+   "id": 4446,
+   "name": "Steel key ring",
+   "qty": 1
+  },
+  {
+   "id": 13274,
+   "name": "Bludgeon spine",
+   "qty": 1
+  },
+  {
+   "id": 13275,
+   "name": "Bludgeon claw",
+   "qty": 1
+  },
+  {
+   "id": 22973,
+   "name": "Hydra's eye",
+   "qty": 1
+  },
+  {
+   "id": 24366,
+   "name": "Scroll box (master)",
+   "qty": 1
+  },
+  {
+   "id": 24365,
+   "name": "Scroll box (elite)",
+   "qty": 2
+  },
+  {
+   "id": 24364,
+   "name": "Scroll box (hard)",
+   "qty": 2
+  },
+  {
+   "id": 24362,
+   "name": "Scroll box (easy)",
+   "qty": 2
+  },
+  {
+   "id": 24361,
+   "name": "Scroll box (beginner)",
+   "qty": 2
+  },
+  {
+   "id": 19835,
+   "name": "Clue scroll (master)",
+   "qty": 1
+  },
+  {
+   "id": 995,
+   "name": "Coins",
+   "qty": 237977859
+  },
+  {
+   "id": 8013,
+   "name": "Teleport to house",
+   "qty": 479
+  }
+ ]
+}

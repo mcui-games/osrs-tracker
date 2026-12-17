@@ -1,0 +1,9 @@
+{
+  "source": "https://oldschool.runescape.wiki/w/Achievement_Diary",
+  "license": "CC BY-NC-SA 3.0 (Old School RuneScape Wiki)",
+  "tiers": ["Easy", "Medium", "Hard", "Elite"],
+  "areas": [
+    "Ardougne", "Desert", "Falador", "Fremennik", "Kandarin", "Karamja",
+    "Kourend & Kebos", "Lumbridge & Draynor", "Morytania", "Varrock", "Western Provinces", "Wilderness"
+  ]
+}

@@ -1,0 +1,2172 @@
+{
+ "source": "https://oldschool.runescape.wiki/w/Quests/List",
+ "license": "CC BY-NC-SA 3.0 (Old School RuneScape Wiki)",
+ "copied": "2026-12-17",
+ "quests": [
+  {
+   "n": "1",
+   "name": "Cook's Assistant",
+   "difficulty": "Novice",
+   "length": "Very Short",
+   "qp": 1,
+   "series": null,
+   "released": "4 January 2001",
+   "members": false
+  },
+  {
+   "n": "2",
+   "name": "Demon Slayer",
+   "difficulty": "Novice",
+   "length": "Short",
+   "qp": 3,
+   "series": "Demon Slayer, #1",
+   "released": "4 January 2001",
+   "members": false
+  },
+  {
+   "n": "3",
+   "name": "The Restless Ghost",
+   "difficulty": "Novice",
+   "length": "Short",
+   "qp": 1,
+   "series": null,
+   "released": "4 January 2001",
+   "members": false
+  },
+  {
+   "n": "4",
+   "name": "Romeo & Juliet",
+   "difficulty": "Novice",
+   "length": "Short",
+   "qp": 5,
+   "series": null,
+   "released": "4 January 2001",
+   "members": false
+  },
+  {
+   "n": "5",
+   "name": "Sheep Shearer",
+   "difficulty": "Novice",
+   "length": "Very Short",
+   "qp": 1,
+   "series": null,
+   "released": "4 January 2001",
+   "members": false
+  },
+  {
+   "n": "6",
+   "name": "Shield of Arrav",
+   "difficulty": "Novice",
+   "length": "Short",
+   "qp": 1,
+   "series": null,
+   "released": "4 January 2001",
+   "members": false
+  },
+  {
+   "n": "7",
+   "name": "Ernest the Chicken",
+   "difficulty": "Novice",
+   "length": "Very Short",
+   "qp": 4,
+   "series": null,
+   "released": "21 January 2001",
+   "members": false
+  },
+  {
+   "n": "8",
+   "name": "Vampyre Slayer",
+   "difficulty": "Intermediate",
+   "length": "Very Short",
+   "qp": 3,
+   "series": null,
+   "released": "28 January 2001",
+   "members": false
+  },
+  {
+   "n": "9",
+   "name": "Imp Catcher",
+   "difficulty": "Novice",
+   "length": "Short",
+   "qp": 1,
+   "series": null,
+   "released": "16 February 2001",
+   "members": false
+  },
+  {
+   "n": "10",
+   "name": "Prince Ali Rescue",
+   "difficulty": "Novice",
+   "length": "Short",
+   "qp": 3,
+   "series": "Kharidian, #1",
+   "released": "28 February 2001",
+   "members": false
+  },
+  {
+   "n": "11",
+   "name": "Doric's Quest",
+   "difficulty": "Novice",
+   "length": "Very Short",
+   "qp": 1,
+   "series": null,
+   "released": "6 April 2001",
+   "members": false
+  },
+  {
+   "n": "12",
+   "name": "Black Knights' Fortress",
+   "difficulty": "Intermediate",
+   "length": "Very Short",
+   "qp": 3,
+   "series": null,
+   "released": "6 April 2001",
+   "members": false
+  },
+  {
+   "n": "13",
+   "name": "Witch's Potion",
+   "difficulty": "Novice",
+   "length": "Very Short",
+   "qp": 1,
+   "series": null,
+   "released": "6 April 2001",
+   "members": false
+  },
+  {
+   "n": "14",
+   "name": "The Knight's Sword",
+   "difficulty": "Intermediate",
+   "length": "Short",
+   "qp": 1,
+   "series": null,
+   "released": "6 April 2001",
+   "members": false
+  },
+  {
+   "n": "15",
+   "name": "Goblin Diplomacy",
+   "difficulty": "Novice",
+   "length": "Very Short",
+   "qp": 5,
+   "series": null,
+   "released": "8 May 2001",
+   "members": false
+  },
+  {
+   "n": "16",
+   "name": "Pirate's Treasure",
+   "difficulty": "Novice",
+   "length": "Very Short",
+   "qp": 2,
+   "series": null,
+   "released": "11 June 2001",
+   "members": false
+  },
+  {
+   "n": "17",
+   "name": "Dragon Slayer I",
+   "difficulty": "Experienced",
+   "length": "Medium",
+   "qp": 2,
+   "series": "Dragonkin, #1",
+   "released": "23 September 2001",
+   "members": false
+  },
+  {
+   "n": "51",
+   "name": "Rune Mysteries",
+   "difficulty": "Novice",
+   "length": "Short",
+   "qp": 1,
+   "series": "Order of Wizards, #1",
+   "released": "29 March 2004",
+   "members": false
+  },
+  {
+   "n": "129",
+   "name": "Misthalin Mystery",
+   "difficulty": "Novice",
+   "length": "Short",
+   "qp": 1,
+   "series": null,
+   "released": "26 January 2017",
+   "members": false
+  },
+  {
+   "n": "135",
+   "name": "The Corsair Curse",
+   "difficulty": "Intermediate",
+   "length": "Short",
+   "qp": 2,
+   "series": null,
+   "released": "7 December 2017",
+   "members": false
+  },
+  {
+   "n": "142",
+   "name": "X Marks the Spot",
+   "difficulty": "Novice",
+   "length": "Very Short",
+   "qp": 1,
+   "series": "Great Kourend, #1",
+   "released": "7 February 2019",
+   "members": false
+  },
+  {
+   "n": "148",
+   "name": "Below Ice Mountain",
+   "difficulty": "Novice",
+   "length": "Short",
+   "qp": 1,
+   "series": null,
+   "released": "14 April 2021",
+   "members": false
+  },
+  {
+   "n": "174",
+   "name": "Learning the Ropes",
+   "difficulty": "Novice",
+   "length": "Very Short",
+   "qp": 1,
+   "series": null,
+   "released": "24 September 2002",
+   "members": false
+  },
+  {
+   "n": "179",
+   "name": "The Ides of Milk",
+   "difficulty": "Novice",
+   "length": "Short",
+   "qp": 1,
+   "series": null,
+   "released": "25 February 2026",
+   "members": false
+  },
+  {
+   "n": "186",
+   "name": "Mudfoot's Big Adventure",
+   "difficulty": "Novice",
+   "length": "Very Short",
+   "qp": 1,
+   "series": null,
+   "released": "3 November 2026",
+   "members": false
+  },
+  {
+   "n": "18",
+   "name": "Druidic Ritual",
+   "difficulty": "Novice",
+   "length": "Very Short",
+   "qp": 4,
+   "series": null,
+   "released": "27 February 2002",
+   "members": true
+  },
+  {
+   "n": "19",
+   "name": "Lost City",
+   "difficulty": "Intermediate",
+   "length": "Short",
+   "qp": 3,
+   "series": null,
+   "released": "27 February 2002",
+   "members": true
+  },
+  {
+   "n": "20",
+   "name": "Witch's House",
+   "difficulty": "Intermediate",
+   "length": "Very Short",
+   "qp": 4,
+   "series": null,
+   "released": "27 February 2002",
+   "members": true
+  },
+  {
+   "n": "21",
+   "name": "Merlin's Crystal",
+   "difficulty": "Intermediate",
+   "length": "Short",
+   "qp": 6,
+   "series": "Camelot, #1",
+   "released": "27 February 2002",
+   "members": true
+  },
+  {
+   "n": "22",
+   "name": "Heroes' Quest",
+   "difficulty": "Experienced",
+   "length": "Medium",
+   "qp": 1,
+   "series": null,
+   "released": "27 February 2002",
+   "members": true
+  },
+  {
+   "n": "23",
+   "name": "Scorpion Catcher",
+   "difficulty": "Intermediate",
+   "length": "Short",
+   "qp": 1,
+   "series": null,
+   "released": "25 March 2002",
+   "members": true
+  },
+  {
+   "n": "24",
+   "name": "Family Crest",
+   "difficulty": "Experienced",
+   "length": "Medium",
+   "qp": 1,
+   "series": null,
+   "released": "9 April 2002",
+   "members": true
+  },
+  {
+   "n": "25",
+   "name": "Tribal Totem",
+   "difficulty": "Intermediate",
+   "length": "Very Short",
+   "qp": 1,
+   "series": null,
+   "released": "30 April 2002",
+   "members": true
+  },
+  {
+   "n": "26",
+   "name": "Fishing Contest",
+   "difficulty": "Novice",
+   "length": "Very Short",
+   "qp": 1,
+   "series": null,
+   "released": "28 May 2002",
+   "members": true
+  },
+  {
+   "n": "27",
+   "name": "Monk's Friend",
+   "difficulty": "Novice",
+   "length": "Very Short",
+   "qp": 1,
+   "series": null,
+   "released": "28 May 2002",
+   "members": true
+  },
+  {
+   "n": "28",
+   "name": "Temple of Ikov",
+   "difficulty": "Intermediate",
+   "length": "Medium",
+   "qp": 1,
+   "series": "Mahjarrat, #5",
+   "released": "17 June 2002",
+   "members": true
+  },
+  {
+   "n": "29",
+   "name": "Clock Tower",
+   "difficulty": "Novice",
+   "length": "Very Short",
+   "qp": 1,
+   "series": null,
+   "released": "17 June 2002",
+   "members": true
+  },
+  {
+   "n": "30",
+   "name": "Holy Grail",
+   "difficulty": "Intermediate",
+   "length": "Short",
+   "qp": 2,
+   "series": "Camelot, #2",
+   "released": "23 July 2002",
+   "members": true
+  },
+  {
+   "n": "31",
+   "name": "Tree Gnome Village",
+   "difficulty": "Intermediate",
+   "length": "Short",
+   "qp": 2,
+   "series": "Gnome quest series",
+   "released": "23 July 2002",
+   "members": true
+  },
+  {
+   "n": "32",
+   "name": "Fight Arena",
+   "difficulty": "Intermediate",
+   "length": "Short",
+   "qp": 2,
+   "series": "Mahjarrat, #3",
+   "released": "23 July 2002",
+   "members": true
+  },
+  {
+   "n": "33",
+   "name": "Hazeel Cult",
+   "difficulty": "Novice",
+   "length": "Very Short",
+   "qp": 1,
+   "series": "Mahjarrat, #2",
+   "released": "15 August 2002",
+   "members": true
+  },
+  {
+   "n": "34",
+   "name": "Sheep Herder",
+   "difficulty": "Novice",
+   "length": "Short",
+   "qp": 4,
+   "series": null,
+   "released": "15 August 2002",
+   "members": true
+  },
+  {
+   "n": "35",
+   "name": "Plague City",
+   "difficulty": "Novice",
+   "length": "Very Short",
+   "qp": 1,
+   "series": "Elf, #1",
+   "released": "27 August 2002",
+   "members": true
+  },
+  {
+   "n": "36",
+   "name": "Sea Slug",
+   "difficulty": "Intermediate",
+   "length": "Short",
+   "qp": 1,
+   "series": "Temple Knight, #3",
+   "released": "9 September 2002",
+   "members": true
+  },
+  {
+   "n": "37",
+   "name": "Waterfall Quest",
+   "difficulty": "Intermediate",
+   "length": "Short",
+   "qp": 1,
+   "series": null,
+   "released": "24 September 2002",
+   "members": true
+  },
+  {
+   "n": "38",
+   "name": "Biohazard",
+   "difficulty": "Novice",
+   "length": "Short",
+   "qp": 3,
+   "series": "Elf, #2",
+   "released": "23 October 2002",
+   "members": true
+  },
+  {
+   "n": "39",
+   "name": "Jungle Potion",
+   "difficulty": "Novice",
+   "length": "Short",
+   "qp": 1,
+   "series": null,
+   "released": "23 October 2002",
+   "members": true
+  },
+  {
+   "n": "40",
+   "name": "The Grand Tree",
+   "difficulty": "Intermediate",
+   "length": "Medium",
+   "qp": 5,
+   "series": "Gnome, #1",
+   "released": "12 December 2002",
+   "members": true
+  },
+  {
+   "n": "41",
+   "name": "Shilo Village",
+   "difficulty": "Intermediate",
+   "length": "Medium",
+   "qp": 2,
+   "series": null,
+   "released": "27 January 2003",
+   "members": true
+  },
+  {
+   "n": "42",
+   "name": "Underground Pass",
+   "difficulty": "Experienced",
+   "length": "Long",
+   "qp": 5,
+   "series": "Elf, #3",
+   "released": "3 March 2003",
+   "members": true
+  },
+  {
+   "n": "43",
+   "name": "Observatory Quest",
+   "difficulty": "Intermediate",
+   "length": "Short",
+   "qp": 2,
+   "series": null,
+   "released": "17 March 2003",
+   "members": true
+  },
+  {
+   "n": "44",
+   "name": "The Tourist Trap",
+   "difficulty": "Intermediate",
+   "length": "Medium",
+   "qp": 2,
+   "series": null,
+   "released": "14 April 2003",
+   "members": true
+  },
+  {
+   "n": "45",
+   "name": "Watchtower",
+   "difficulty": "Intermediate",
+   "length": "Medium",
+   "qp": 4,
+   "series": null,
+   "released": "7 May 2003",
+   "members": true
+  },
+  {
+   "n": "46",
+   "name": "Dwarf Cannon",
+   "difficulty": "Novice",
+   "length": "Short",
+   "qp": 1,
+   "series": null,
+   "released": "27 May 2003",
+   "members": true
+  },
+  {
+   "n": "47",
+   "name": "Murder Mystery",
+   "difficulty": "Novice",
+   "length": "Short",
+   "qp": 3,
+   "series": null,
+   "released": "9 June 2003",
+   "members": true
+  },
+  {
+   "n": "48",
+   "name": "The Dig Site",
+   "difficulty": "Intermediate",
+   "length": "Medium",
+   "qp": 2,
+   "series": "Mahjarrat, #1",
+   "released": "9 July 2003",
+   "members": true
+  },
+  {
+   "n": "49",
+   "name": "Gertrude's Cat",
+   "difficulty": "Novice",
+   "length": "Very Short",
+   "qp": 1,
+   "series": null,
+   "released": "28 July 2003",
+   "members": true
+  },
+  {
+   "n": "50",
+   "name": "Legends' Quest",
+   "difficulty": "Master",
+   "length": "Long",
+   "qp": 4,
+   "series": null,
+   "released": "20 August 2003",
+   "members": true
+  },
+  {
+   "n": "52",
+   "name": "Big Chompy Bird Hunting",
+   "difficulty": "Intermediate",
+   "length": "Short",
+   "qp": 2,
+   "series": null,
+   "released": "18 May 2004",
+   "members": true
+  },
+  {
+   "n": "53",
+   "name": "Elemental Workshop I",
+   "difficulty": "Novice",
+   "length": "Very Short",
+   "qp": 1,
+   "series": "Elemental Workshop, #1",
+   "released": "2 June 2004",
+   "members": true
+  },
+  {
+   "n": "54",
+   "name": "Priest in Peril",
+   "difficulty": "Novice",
+   "length": "Short",
+   "qp": 1,
+   "series": null,
+   "released": "29 June 2004",
+   "members": true
+  },
+  {
+   "n": "55",
+   "name": "Nature Spirit",
+   "difficulty": "Intermediate",
+   "length": "Short",
+   "qp": 2,
+   "series": null,
+   "released": "13 July 2004",
+   "members": true
+  },
+  {
+   "n": "56",
+   "name": "Death Plateau",
+   "difficulty": "Novice",
+   "length": "Short",
+   "qp": 1,
+   "series": "Troll, #1",
+   "released": "9 August 2004",
+   "members": true
+  },
+  {
+   "n": "57",
+   "name": "Troll Stronghold",
+   "difficulty": "Intermediate",
+   "length": "Short",
+   "qp": 1,
+   "series": "Troll, #2",
+   "released": "24 August 2004",
+   "members": true
+  },
+  {
+   "n": "58",
+   "name": "Tai Bwo Wannai Trio",
+   "difficulty": "Intermediate",
+   "length": "Medium",
+   "qp": 2,
+   "series": null,
+   "released": "14 September 2004",
+   "members": true
+  },
+  {
+   "n": "59",
+   "name": "Regicide",
+   "difficulty": "Experienced",
+   "length": "Long",
+   "qp": 3,
+   "series": "Elf, #4",
+   "released": "20 September 2004",
+   "members": true
+  },
+  {
+   "n": "60",
+   "name": "Eadgar's Ruse",
+   "difficulty": "Intermediate",
+   "length": "Medium",
+   "qp": 1,
+   "series": "Troll, #3",
+   "released": "5 October 2004",
+   "members": true
+  },
+  {
+   "n": "61",
+   "name": "Shades of Mort'ton",
+   "difficulty": "Intermediate",
+   "length": "Short",
+   "qp": 3,
+   "series": null,
+   "released": "18 October 2004",
+   "members": true
+  },
+  {
+   "n": "62",
+   "name": "The Fremennik Trials",
+   "difficulty": "Intermediate",
+   "length": "Medium",
+   "qp": 3,
+   "series": "Fremennik, #1",
+   "released": "2 November 2004",
+   "members": true
+  },
+  {
+   "n": "63",
+   "name": "Horror from the Deep",
+   "difficulty": "Intermediate",
+   "length": "Short",
+   "qp": 2,
+   "series": null,
+   "released": "17 November 2004",
+   "members": true
+  },
+  {
+   "n": "64",
+   "name": "Throne of Miscellania",
+   "difficulty": "Experienced",
+   "length": "Medium",
+   "qp": 1,
+   "series": "Miscellania, #1",
+   "released": "29 November 2004",
+   "members": true
+  },
+  {
+   "n": "65",
+   "name": "Monkey Madness I",
+   "difficulty": "Master",
+   "length": "Long",
+   "qp": 3,
+   "series": "Gnome, #4",
+   "released": "6 December 2004",
+   "members": true
+  },
+  {
+   "n": "66",
+   "name": "Haunted Mine",
+   "difficulty": "Experienced",
+   "length": "Short",
+   "qp": 2,
+   "series": null,
+   "released": "21 December 2004",
+   "members": true
+  },
+  {
+   "n": "67",
+   "name": "Troll Romance",
+   "difficulty": "Intermediate",
+   "length": "Short",
+   "qp": 2,
+   "series": null,
+   "released": "5 January 2005",
+   "members": true
+  },
+  {
+   "n": "68",
+   "name": "In Search of the Myreque",
+   "difficulty": "Intermediate",
+   "length": "Short",
+   "qp": 2,
+   "series": "Myreque, #1",
+   "released": "10 January 2005",
+   "members": true
+  },
+  {
+   "n": "69",
+   "name": "Creature of Fenkenstrain",
+   "difficulty": "Intermediate",
+   "length": "Medium",
+   "qp": 2,
+   "series": null,
+   "released": "31 January 2005",
+   "members": true
+  },
+  {
+   "n": "70",
+   "name": "Roving Elves",
+   "difficulty": "Experienced",
+   "length": "Short",
+   "qp": 1,
+   "series": "Elf, #5",
+   "released": "7 February 2005",
+   "members": true
+  },
+  {
+   "n": "71",
+   "name": "Ghosts Ahoy",
+   "difficulty": "Intermediate",
+   "length": "Medium",
+   "qp": 2,
+   "series": null,
+   "released": "15 February 2005",
+   "members": true
+  },
+  {
+   "n": "72",
+   "name": "One Small Favour",
+   "difficulty": "Experienced",
+   "length": "Long",
+   "qp": 2,
+   "series": null,
+   "released": "28 February 2005",
+   "members": true
+  },
+  {
+   "n": "73",
+   "name": "Mountain Daughter",
+   "difficulty": "Intermediate",
+   "length": "Medium",
+   "qp": 2,
+   "series": null,
+   "released": "7 March 2005",
+   "members": true
+  },
+  {
+   "n": "74",
+   "name": "Between a Rock...",
+   "difficulty": "Experienced",
+   "length": "Medium",
+   "qp": 2,
+   "series": null,
+   "released": "21 March 2005",
+   "members": true
+  },
+  {
+   "n": "75",
+   "name": "The Feud",
+   "difficulty": "Intermediate",
+   "length": "Medium",
+   "qp": 1,
+   "series": null,
+   "released": "4 April 2005",
+   "members": true
+  },
+  {
+   "n": "76",
+   "name": "The Golem",
+   "difficulty": "Intermediate",
+   "length": "Short",
+   "qp": 1,
+   "series": null,
+   "released": "11 April 2005",
+   "members": true
+  },
+  {
+   "n": "77",
+   "name": "Desert Treasure I",
+   "difficulty": "Master",
+   "length": "Long",
+   "qp": 3,
+   "series": "Mahjarrat, #7",
+   "released": "18 April 2005",
+   "members": true
+  },
+  {
+   "n": "78",
+   "name": "Icthlarin's Little Helper",
+   "difficulty": "Intermediate",
+   "length": "Medium",
+   "qp": 2,
+   "series": "Kharidian, #2",
+   "released": "26 April 2005",
+   "members": true
+  },
+  {
+   "n": "79",
+   "name": "Tears of Guthix",
+   "difficulty": "Intermediate",
+   "length": "Very Short",
+   "qp": 1,
+   "series": null,
+   "released": "4 May 2005",
+   "members": true
+  },
+  {
+   "n": "80",
+   "name": "Zogre Flesh Eaters",
+   "difficulty": "Intermediate",
+   "length": "Short",
+   "qp": 1,
+   "series": null,
+   "released": "17 May 2005",
+   "members": true
+  },
+  {
+   "n": "81",
+   "name": "The Lost Tribe",
+   "difficulty": "Intermediate",
+   "length": "Short",
+   "qp": 1,
+   "series": "Dorgeshuun, #1",
+   "released": "31 May 2005",
+   "members": true
+  },
+  {
+   "n": "82",
+   "name": "The Giant Dwarf",
+   "difficulty": "Intermediate",
+   "length": "Medium",
+   "qp": 2,
+   "series": "Red Axe, #1",
+   "released": "31 May 2005",
+   "members": true
+  },
+  {
+   "n": "83",
+   "name": "Recruitment Drive",
+   "difficulty": "Novice",
+   "length": "Short",
+   "qp": 1,
+   "series": "Temple Knight, #1",
+   "released": "27 June 2005",
+   "members": true
+  },
+  {
+   "n": "84",
+   "name": "Mourning's End Part I",
+   "difficulty": "Master",
+   "length": "Medium",
+   "qp": 2,
+   "series": "Elf, #6",
+   "released": "19 July 2005",
+   "members": true
+  },
+  {
+   "n": "85",
+   "name": "Forgettable Tale...",
+   "difficulty": "Intermediate",
+   "length": "Long",
+   "qp": 2,
+   "series": "Red Axe, #2",
+   "released": "26 July 2005",
+   "members": true
+  },
+  {
+   "n": "86",
+   "name": "Garden of Tranquillity",
+   "difficulty": "Intermediate",
+   "length": "Long",
+   "qp": 2,
+   "series": null,
+   "released": "30 August 2005",
+   "members": true
+  },
+  {
+   "n": "87",
+   "name": "A Tail of Two Cats",
+   "difficulty": "Intermediate",
+   "length": "Medium",
+   "qp": 2,
+   "series": "Dragonkin, #2",
+   "released": "26 September 2005",
+   "members": true
+  },
+  {
+   "n": "88",
+   "name": "Wanted!",
+   "difficulty": "Intermediate",
+   "length": "Medium",
+   "qp": 1,
+   "series": "Temple Knight, #2",
+   "released": "17 October 2005",
+   "members": true
+  },
+  {
+   "n": "89",
+   "name": "Mourning's End Part II",
+   "difficulty": "Master",
+   "length": "Long",
+   "qp": 2,
+   "series": "Elf, #7",
+   "released": "17 October 2005",
+   "members": true
+  },
+  {
+   "n": "90",
+   "name": "Rum Deal",
+   "difficulty": "Experienced",
+   "length": "Medium",
+   "qp": 2,
+   "series": "Pirate, #1",
+   "released": "31 October 2005",
+   "members": true
+  },
+  {
+   "n": "91",
+   "name": "Shadow of the Storm",
+   "difficulty": "Intermediate",
+   "length": "Medium",
+   "qp": 1,
+   "series": "Demon Slayer, #2",
+   "released": "14 November 2005",
+   "members": true
+  },
+  {
+   "n": "92",
+   "name": "Making History",
+   "difficulty": "Intermediate",
+   "length": "Short",
+   "qp": 3,
+   "series": null,
+   "released": "22 November 2005",
+   "members": true
+  },
+  {
+   "n": "93",
+   "name": "Ratcatchers",
+   "difficulty": "Intermediate",
+   "length": "Medium",
+   "qp": 2,
+   "series": null,
+   "released": "28 November 2005",
+   "members": true
+  },
+  {
+   "n": "94",
+   "name": "Spirits of the Elid",
+   "difficulty": "Intermediate",
+   "length": "Short",
+   "qp": 2,
+   "series": null,
+   "released": "5 December 2005",
+   "members": true
+  },
+  {
+   "n": "95",
+   "name": "Devious Minds",
+   "difficulty": "Experienced",
+   "length": "Short",
+   "qp": 1,
+   "series": "Mahjarrat, #11",
+   "released": "19 December 2005",
+   "members": true
+  },
+  {
+   "n": "96",
+   "name": "The Hand in the Sand",
+   "difficulty": "Intermediate",
+   "length": "Short",
+   "qp": 1,
+   "series": null,
+   "released": "10 January 2006",
+   "members": true
+  },
+  {
+   "n": "97",
+   "name": "Enakhra's Lament",
+   "difficulty": "Experienced",
+   "length": "Medium",
+   "qp": 2,
+   "series": "Mahjarrat, #4",
+   "released": "23 January 2006",
+   "members": true
+  },
+  {
+   "n": "98",
+   "name": "Cabin Fever",
+   "difficulty": "Experienced",
+   "length": "Short",
+   "qp": 2,
+   "series": "Pirate, #2",
+   "released": "7 February 2006",
+   "members": true
+  },
+  {
+   "n": "99",
+   "name": "Fairytale I - Growing Pains",
+   "difficulty": "Intermediate",
+   "length": "Medium",
+   "qp": 2,
+   "series": "Fairytale, #1",
+   "released": "27 February 2006",
+   "members": true
+  },
+  {
+   "n": "100",
+   "name": "Recipe for Disaster",
+   "difficulty": "Special",
+   "length": "Very Long",
+   "qp": 10,
+   "series": null,
+   "released": "15 March 2006",
+   "members": true
+  },
+  {
+   "n": "100.1",
+   "name": "Another Cook's Quest",
+   "difficulty": "Special",
+   "length": "Short",
+   "qp": 1,
+   "series": null,
+   "released": "15 March 2006",
+   "members": true,
+   "parent": "Recipe for Disaster"
+  },
+  {
+   "n": "100.2",
+   "name": "Freeing the Mountain Dwarf",
+   "difficulty": "Special",
+   "length": "Short",
+   "qp": 1,
+   "series": null,
+   "released": "15 March 2006",
+   "members": true,
+   "parent": "Recipe for Disaster"
+  },
+  {
+   "n": "100.3",
+   "name": "Freeing the Goblin generals",
+   "difficulty": "Special",
+   "length": "Short",
+   "qp": 1,
+   "series": null,
+   "released": "15 March 2006",
+   "members": true,
+   "parent": "Recipe for Disaster"
+  },
+  {
+   "n": "100.4",
+   "name": "Freeing Pirate Pete",
+   "difficulty": "Special",
+   "length": "Medium",
+   "qp": 1,
+   "series": null,
+   "released": "15 March 2006",
+   "members": true,
+   "parent": "Recipe for Disaster"
+  },
+  {
+   "n": "100.5",
+   "name": "Freeing the Lumbridge Guide",
+   "difficulty": "Special",
+   "length": "Short",
+   "qp": 1,
+   "series": null,
+   "released": "15 March 2006",
+   "members": true,
+   "parent": "Recipe for Disaster"
+  },
+  {
+   "n": "100.6",
+   "name": "Freeing Evil Dave",
+   "difficulty": "Special",
+   "length": "Medium",
+   "qp": 1,
+   "series": null,
+   "released": "15 March 2006",
+   "members": true,
+   "parent": "Recipe for Disaster"
+  },
+  {
+   "n": "100.7",
+   "name": "Freeing King Awowogei",
+   "difficulty": "Special",
+   "length": "Long",
+   "qp": 1,
+   "series": null,
+   "released": "15 March 2006",
+   "members": true,
+   "parent": "Recipe for Disaster"
+  },
+  {
+   "n": "100.8",
+   "name": "Freeing Sir Amik Varze",
+   "difficulty": "Special",
+   "length": "Medium",
+   "qp": 1,
+   "series": null,
+   "released": "15 March 2006",
+   "members": true,
+   "parent": "Recipe for Disaster"
+  },
+  {
+   "n": "100.9",
+   "name": "Freeing Skrach Uglogwee",
+   "difficulty": "Special",
+   "length": "Medium",
+   "qp": 1,
+   "series": null,
+   "released": "15 March 2006",
+   "members": true,
+   "parent": "Recipe for Disaster"
+  },
+  {
+   "n": "100.10",
+   "name": "Defeating the Culinaromancer",
+   "difficulty": "Special",
+   "length": "Short",
+   "qp": 1,
+   "series": null,
+   "released": "15 March 2006",
+   "members": true,
+   "parent": "Recipe for Disaster"
+  },
+  {
+   "n": "101",
+   "name": "In Aid of the Myreque",
+   "difficulty": "Intermediate",
+   "length": "Medium",
+   "qp": 2,
+   "series": "Myreque, #2",
+   "released": "22 March 2006",
+   "members": true
+  },
+  {
+   "n": "102",
+   "name": "A Soul's Bane",
+   "difficulty": "Intermediate",
+   "length": "Short",
+   "qp": 1,
+   "series": null,
+   "released": "3 April 2006",
+   "members": true
+  },
+  {
+   "n": "103",
+   "name": "Rag and Bone Man I",
+   "difficulty": "Novice",
+   "length": "Short",
+   "qp": 1,
+   "series": "Rag and Bone Man, #1",
+   "released": "10 April 2006",
+   "members": true
+  },
+  {
+   "n": "104",
+   "name": "Swan Song",
+   "difficulty": "Master",
+   "length": "Medium",
+   "qp": 2,
+   "series": null,
+   "released": "2 May 2006",
+   "members": true
+  },
+  {
+   "n": "105",
+   "name": "Royal Trouble",
+   "difficulty": "Experienced",
+   "length": "Medium",
+   "qp": 1,
+   "series": "Miscellania, #2",
+   "released": "22 May 2006",
+   "members": true
+  },
+  {
+   "n": "106",
+   "name": "Death to the Dorgeshuun",
+   "difficulty": "Intermediate",
+   "length": "Medium",
+   "qp": 1,
+   "series": "Dorgeshuun, #2",
+   "released": "21 June 2006",
+   "members": true
+  },
+  {
+   "n": "107",
+   "name": "Fairytale II - Cure a Queen",
+   "difficulty": "Experienced",
+   "length": "Medium",
+   "qp": 2,
+   "series": "Fairytale, #2",
+   "released": "11 July 2006",
+   "members": true
+  },
+  {
+   "n": "108",
+   "name": "Lunar Diplomacy",
+   "difficulty": "Experienced",
+   "length": "Long",
+   "qp": 2,
+   "series": "Fremennik, #3",
+   "released": "24 July 2006",
+   "members": true
+  },
+  {
+   "n": "109",
+   "name": "The Eyes of Glouphrie",
+   "difficulty": "Intermediate",
+   "length": "Medium",
+   "qp": 2,
+   "series": "Gnome, #2",
+   "released": "15 August 2006",
+   "members": true
+  },
+  {
+   "n": "110",
+   "name": "Darkness of Hallowvale",
+   "difficulty": "Experienced",
+   "length": "Long",
+   "qp": 2,
+   "series": "Myreque, #3",
+   "released": "4 September 2006",
+   "members": true
+  },
+  {
+   "n": "111",
+   "name": "The Slug Menace",
+   "difficulty": "Intermediate",
+   "length": "Medium",
+   "qp": 1,
+   "series": "Temple Knight, #4",
+   "released": "20 September 2006",
+   "members": true
+  },
+  {
+   "n": "112",
+   "name": "Elemental Workshop II",
+   "difficulty": "Intermediate",
+   "length": "Short",
+   "qp": 1,
+   "series": "Elemental Workshop, #2",
+   "released": "2 October 2006",
+   "members": true
+  },
+  {
+   "n": "113",
+   "name": "My Arm's Big Adventure",
+   "difficulty": "Experienced",
+   "length": "Medium",
+   "qp": 1,
+   "series": "Troll, #4",
+   "released": "23 October 2006",
+   "members": true
+  },
+  {
+   "n": "114",
+   "name": "Enlightened Journey",
+   "difficulty": "Intermediate",
+   "length": "Short",
+   "qp": 1,
+   "series": null,
+   "released": "6 November 2006",
+   "members": true
+  },
+  {
+   "n": "115",
+   "name": "Eagles' Peak",
+   "difficulty": "Novice",
+   "length": "Short",
+   "qp": 2,
+   "series": null,
+   "released": "28 November 2006",
+   "members": true
+  },
+  {
+   "n": "116",
+   "name": "Animal Magnetism",
+   "difficulty": "Intermediate",
+   "length": "Medium",
+   "qp": 1,
+   "series": null,
+   "released": "12 December 2006",
+   "members": true
+  },
+  {
+   "n": "117",
+   "name": "Contact!",
+   "difficulty": "Experienced",
+   "length": "Short",
+   "qp": 1,
+   "series": "Kharidian, #3",
+   "released": "10 January 2007",
+   "members": true
+  },
+  {
+   "n": "118",
+   "name": "Cold War",
+   "difficulty": "Intermediate",
+   "length": "Medium",
+   "qp": 1,
+   "series": "Penguin, #1",
+   "released": "29 January 2007",
+   "members": true
+  },
+  {
+   "n": "119",
+   "name": "The Fremennik Isles",
+   "difficulty": "Experienced",
+   "length": "Medium",
+   "qp": 1,
+   "series": "Fremennik, #2",
+   "released": "6 February 2007",
+   "members": true
+  },
+  {
+   "n": "120",
+   "name": "Tower of Life",
+   "difficulty": "Novice",
+   "length": "Medium",
+   "qp": 2,
+   "series": null,
+   "released": "19 February 2007",
+   "members": true
+  },
+  {
+   "n": "121",
+   "name": "The Great Brain Robbery",
+   "difficulty": "Experienced",
+   "length": "Medium",
+   "qp": 2,
+   "series": "Pirate, #3",
+   "released": "6 March 2007",
+   "members": true
+  },
+  {
+   "n": "122",
+   "name": "What Lies Below",
+   "difficulty": "Intermediate",
+   "length": "Short",
+   "qp": 1,
+   "series": null,
+   "released": "27 March 2007",
+   "members": true
+  },
+  {
+   "n": "123",
+   "name": "Olaf's Quest",
+   "difficulty": "Intermediate",
+   "length": "Short",
+   "qp": 1,
+   "series": null,
+   "released": "10 April 2007",
+   "members": true
+  },
+  {
+   "n": "124",
+   "name": "Another Slice of H.A.M.",
+   "difficulty": "Intermediate",
+   "length": "Short",
+   "qp": 1,
+   "series": "Dorgeshuun, #3",
+   "released": "24 April 2007",
+   "members": true
+  },
+  {
+   "n": "125",
+   "name": "Dream Mentor",
+   "difficulty": "Master",
+   "length": "Medium",
+   "qp": 2,
+   "series": null,
+   "released": "15 May 2007",
+   "members": true
+  },
+  {
+   "n": "126",
+   "name": "Grim Tales",
+   "difficulty": "Master",
+   "length": "Medium",
+   "qp": 1,
+   "series": null,
+   "released": "4 June 2007",
+   "members": true
+  },
+  {
+   "n": "127",
+   "name": "King's Ransom",
+   "difficulty": "Experienced",
+   "length": "Medium",
+   "qp": 1,
+   "series": "Camelot, #3",
+   "released": "24 July 2007",
+   "members": true
+  },
+  {
+   "n": "128",
+   "name": "Monkey Madness II",
+   "difficulty": "Grandmaster",
+   "length": "Very Long",
+   "qp": 4,
+   "series": "Gnome, #5",
+   "released": "6 May 2016",
+   "members": true
+  },
+  {
+   "n": "130",
+   "name": "Client of Kourend",
+   "difficulty": "Novice",
+   "length": "Short",
+   "qp": 1,
+   "series": "Great Kourend, #2",
+   "released": "20 April 2017",
+   "members": true
+  },
+  {
+   "n": "131",
+   "name": "Rag and Bone Man II",
+   "difficulty": "Experienced",
+   "length": "Medium",
+   "qp": 1,
+   "series": "Rag and Bone Man, #2",
+   "released": "10 April 2006",
+   "members": true
+  },
+  {
+   "n": "132",
+   "name": "Bone Voyage",
+   "difficulty": "Intermediate",
+   "length": "Short",
+   "qp": 1,
+   "series": null,
+   "released": "7 September 2017",
+   "members": true
+  },
+  {
+   "n": "133",
+   "name": "The Queen of Thieves",
+   "difficulty": "Intermediate",
+   "length": "Very Short",
+   "qp": 1,
+   "series": "Great Kourend, #3A",
+   "released": "9 November 2017",
+   "members": true
+  },
+  {
+   "n": "134",
+   "name": "The Depths of Despair",
+   "difficulty": "Intermediate",
+   "length": "Short",
+   "qp": 1,
+   "series": "Great Kourend, #3B",
+   "released": "9 November 2017",
+   "members": true
+  },
+  {
+   "n": "136",
+   "name": "Dragon Slayer II",
+   "difficulty": "Grandmaster",
+   "length": "Very Long",
+   "qp": 5,
+   "series": "Dragonkin, #3",
+   "released": "4 January 2018",
+   "members": true
+  },
+  {
+   "n": "137",
+   "name": "Tale of the Righteous",
+   "difficulty": "Intermediate",
+   "length": "Short",
+   "qp": 1,
+   "series": "Great Kourend, #3E",
+   "released": "19 April 2018",
+   "members": true
+  },
+  {
+   "n": "138",
+   "name": "A Taste of Hope",
+   "difficulty": "Experienced",
+   "length": "Medium",
+   "qp": 1,
+   "series": "Myreque, #4",
+   "released": "24 May 2018",
+   "members": true
+  },
+  {
+   "n": "139",
+   "name": "Making Friends with My Arm",
+   "difficulty": "Master",
+   "length": "Medium",
+   "qp": 2,
+   "series": "Troll, #5",
+   "released": "6 September 2018",
+   "members": true
+  },
+  {
+   "n": "140",
+   "name": "The Forsaken Tower",
+   "difficulty": "Intermediate",
+   "length": "Short",
+   "qp": 1,
+   "series": "Great Kourend, #3D",
+   "released": "10 January 2019",
+   "members": true
+  },
+  {
+   "n": "141",
+   "name": "The Ascent of Arceuus",
+   "difficulty": "Intermediate",
+   "length": "Short",
+   "qp": 1,
+   "series": "Great Kourend, #3C",
+   "released": "10 January 2019",
+   "members": true
+  },
+  {
+   "n": "143",
+   "name": "Song of the Elves",
+   "difficulty": "Grandmaster",
+   "length": "Very Long",
+   "qp": 4,
+   "series": "Elf, #8",
+   "released": "25 July 2019",
+   "members": true
+  },
+  {
+   "n": "144",
+   "name": "The Fremennik Exiles",
+   "difficulty": "Master",
+   "length": "Medium",
+   "qp": 2,
+   "series": "Fremennik, #4",
+   "released": "26 September 2019",
+   "members": true
+  },
+  {
+   "n": "145",
+   "name": "Sins of the Father",
+   "difficulty": "Master",
+   "length": "Long",
+   "qp": 2,
+   "series": "Myreque, #5",
+   "released": "4 June 2020",
+   "members": true
+  },
+  {
+   "n": "146",
+   "name": "A Porcine of Interest",
+   "difficulty": "Novice",
+   "length": "Very Short",
+   "qp": 1,
+   "series": null,
+   "released": "10 September 2020",
+   "members": true
+  },
+  {
+   "n": "147",
+   "name": "Getting Ahead",
+   "difficulty": "Intermediate",
+   "length": "Short",
+   "qp": 1,
+   "series": "Twisted Tales",
+   "released": "25 November 2020",
+   "members": true
+  },
+  {
+   "n": "149",
+   "name": "A Night at the Theatre",
+   "difficulty": "Master",
+   "length": "Medium",
+   "qp": 2,
+   "series": null,
+   "released": "3 June 2021",
+   "members": true
+  },
+  {
+   "n": "150",
+   "name": "A Kingdom Divided",
+   "difficulty": "Experienced",
+   "length": "Long",
+   "qp": 2,
+   "series": "Great Kourend, #4",
+   "released": "16 June 2021",
+   "members": true
+  },
+  {
+   "n": "151",
+   "name": "Land of the Goblins",
+   "difficulty": "Experienced",
+   "length": "Medium",
+   "qp": 2,
+   "series": "Dorgeshuun, #4",
+   "released": "9 February 2022",
+   "members": true
+  },
+  {
+   "n": "152",
+   "name": "Temple of the Eye",
+   "difficulty": "Intermediate",
+   "length": "Short",
+   "qp": 1,
+   "series": "Order of Wizards, #3",
+   "released": "23 March 2022",
+   "members": true
+  },
+  {
+   "n": "153",
+   "name": "Beneath Cursed Sands",
+   "difficulty": "Master",
+   "length": "Medium",
+   "qp": 2,
+   "series": "Kharidian, #4",
+   "released": "27 April 2022",
+   "members": true
+  },
+  {
+   "n": "154",
+   "name": "Sleeping Giants",
+   "difficulty": "Intermediate",
+   "length": "Very Short",
+   "qp": 1,
+   "series": null,
+   "released": "8 June 2022",
+   "members": true
+  },
+  {
+   "n": "155",
+   "name": "The Garden of Death",
+   "difficulty": "Intermediate",
+   "length": "Short",
+   "qp": 1,
+   "series": "Twisted Tales",
+   "released": "30 November 2022",
+   "members": true
+  },
+  {
+   "n": "156",
+   "name": "Secrets of the North",
+   "difficulty": "Master",
+   "length": "Medium",
+   "qp": 2,
+   "series": "Mahjarrat, #13",
+   "released": "11 January 2023",
+   "members": true
+  },
+  {
+   "n": "157",
+   "name": "Desert Treasure II - The Fallen Empire",
+   "difficulty": "Grandmaster",
+   "length": "Very Long",
+   "qp": 5,
+   "series": "Mahjarrat, #14",
+   "released": "26 July 2023",
+   "members": true
+  },
+  {
+   "n": "158",
+   "name": "The Path of Glouphrie",
+   "difficulty": "Experienced",
+   "length": "Medium",
+   "qp": 2,
+   "series": "Gnome, #3",
+   "released": "13 September 2023",
+   "members": true
+  },
+  {
+   "n": "159",
+   "name": "Children of the Sun",
+   "difficulty": "Novice",
+   "length": "Very Short",
+   "qp": 1,
+   "series": "Twilight Emissaries, #1",
+   "released": "10 January 2024",
+   "members": true
+  },
+  {
+   "n": "160",
+   "name": "Defender of Varrock",
+   "difficulty": "Experienced",
+   "length": "Medium",
+   "qp": 2,
+   "series": "Mahjarrat, #6",
+   "released": "21 February 2024",
+   "members": true
+  },
+  {
+   "n": "161",
+   "name": "Twilight's Promise",
+   "difficulty": "Intermediate",
+   "length": "Short",
+   "qp": 1,
+   "series": "Twilight Emissaries, #2",
+   "released": "20 March 2024",
+   "members": true
+  },
+  {
+   "n": "162",
+   "name": "At First Light",
+   "difficulty": "Intermediate",
+   "length": "Short",
+   "qp": 1,
+   "series": null,
+   "released": "20 March 2024",
+   "members": true
+  },
+  {
+   "n": "163",
+   "name": "Perilous Moons",
+   "difficulty": "Master",
+   "length": "Medium",
+   "qp": 2,
+   "series": null,
+   "released": "20 March 2024",
+   "members": true
+  },
+  {
+   "n": "164",
+   "name": "The Ribbiting Tale of a Lily Pad Labour Dispute",
+   "difficulty": "Novice",
+   "length": "Very Short",
+   "qp": 1,
+   "series": null,
+   "released": "20 March 2024",
+   "members": true
+  },
+  {
+   "n": "165",
+   "name": "While Guthix Sleeps",
+   "difficulty": "Grandmaster",
+   "length": "Very Long",
+   "qp": 5,
+   "series": "Mahjarrat, #15",
+   "released": "10 July 2024",
+   "members": true
+  },
+  {
+   "n": "166",
+   "name": "The Heart of Darkness",
+   "difficulty": "Experienced",
+   "length": "Medium",
+   "qp": 2,
+   "series": "Twilight Emissaries, #3",
+   "released": "25 September 2024",
+   "members": true
+  },
+  {
+   "n": "167",
+   "name": "Death on the Isle",
+   "difficulty": "Intermediate",
+   "length": "Medium",
+   "qp": 2,
+   "series": null,
+   "released": "25 September 2024",
+   "members": true
+  },
+  {
+   "n": "168",
+   "name": "Meat and Greet",
+   "difficulty": "Experienced",
+   "length": "Short",
+   "qp": 1,
+   "series": null,
+   "released": "25 September 2024",
+   "members": true
+  },
+  {
+   "n": "169",
+   "name": "Ethically Acquired Antiquities",
+   "difficulty": "Novice",
+   "length": "Short",
+   "qp": 1,
+   "series": null,
+   "released": "25 September 2024",
+   "members": true
+  },
+  {
+   "n": "170",
+   "name": "The Curse of Arrav",
+   "difficulty": "Master",
+   "length": "Medium",
+   "qp": 2,
+   "series": "Mahjarrat, #10",
+   "released": "6 November 2024",
+   "members": true
+  },
+  {
+   "n": "171",
+   "name": "The Final Dawn",
+   "difficulty": "Master",
+   "length": "Long",
+   "qp": 3,
+   "series": "Twilight Emissaries, #4",
+   "released": "23 July 2025",
+   "members": true
+  },
+  {
+   "n": "172",
+   "name": "Shadows of Custodia",
+   "difficulty": "Experienced",
+   "length": "Short",
+   "qp": 2,
+   "series": null,
+   "released": "23 July 2025",
+   "members": true
+  },
+  {
+   "n": "173",
+   "name": "Scrambled!",
+   "difficulty": "Intermediate",
+   "length": "Short",
+   "qp": 1,
+   "series": null,
+   "released": "23 July 2025",
+   "members": true
+  },
+  {
+   "n": "175",
+   "name": "Pandemonium",
+   "difficulty": "Novice",
+   "length": "Short",
+   "qp": 1,
+   "series": null,
+   "released": "19 November 2025",
+   "members": true
+  },
+  {
+   "n": "176",
+   "name": "Prying Times",
+   "difficulty": "Intermediate",
+   "length": "Short",
+   "qp": 1,
+   "series": null,
+   "released": "19 November 2025",
+   "members": true
+  },
+  {
+   "n": "177",
+   "name": "Current Affairs",
+   "difficulty": "Novice",
+   "length": "Short",
+   "qp": 1,
+   "series": null,
+   "released": "19 November 2025",
+   "members": true
+  },
+  {
+   "n": "178",
+   "name": "Troubled Tortugans",
+   "difficulty": "Experienced",
+   "length": "Medium",
+   "qp": 1,
+   "series": "Tortugan, #1",
+   "released": "19 November 2025",
+   "members": true
+  },
+  {
+   "n": "180",
+   "name": "The Red Reef",
+   "difficulty": "Experienced",
+   "length": "Medium",
+   "qp": 2,
+   "series": "Tortugan, #2",
+   "released": "20 May 2026",
+   "members": true
+  },
+  {
+   "n": "181",
+   "name": "The Blood Moon Rises",
+   "difficulty": "Grandmaster",
+   "length": "Very Long",
+   "qp": 4,
+   "series": "Myreque, #6",
+   "released": "30 June 2026",
+   "members": true
+  },
+  {
+   "n": "182",
+   "name": "Fallen From Grace",
+   "difficulty": "Experienced",
+   "length": "Short",
+   "qp": 2,
+   "series": null,
+   "released": "29 July 2026",
+   "members": true
+  },
+  {
+   "n": "183",
+   "name": "A Ruff Situation",
+   "difficulty": "Novice",
+   "length": "Short",
+   "qp": 1,
+   "series": null,
+   "released": "8 September 2026",
+   "members": true
+  },
+  {
+   "n": "184",
+   "name": "Crab Quest",
+   "difficulty": "Intermediate",
+   "length": "Short",
+   "qp": 1,
+   "series": null,
+   "released": "8 September 2026",
+   "members": true
+  },
+  {
+   "n": "185",
+   "name": "Daddy's Home",
+   "difficulty": "Novice",
+   "length": "Short",
+   "qp": 1,
+   "series": null,
+   "released": "26 August 2020",
+   "members": true
+  },
+  {
+   "n": "187",
+   "name": "The Writing's on the Wall",
+   "difficulty": "Intermediate",
+   "length": "Short",
+   "qp": 1,
+   "series": "Twisted Tales",
+   "released": "3 November 2026",
+   "members": true
+  },
+  {
+   "n": "188",
+   "name": "The Birds and the Wasps",
+   "difficulty": "Novice",
+   "length": "Short",
+   "qp": 1,
+   "series": null,
+   "released": "11 November 2026",
+   "members": true
+  },
+  {
+   "n": "189",
+   "name": "A Shell of a Friend",
+   "difficulty": "Intermediate",
+   "length": "Very Short",
+   "qp": 2,
+   "series": null,
+   "released": "11 November 2026",
+   "members": true
+  },
+  {
+   "n": "190",
+   "name": "A New Leaf",
+   "difficulty": "Intermediate",
+   "length": "Short",
+   "qp": 2,
+   "series": null,
+   "released": "18 November 2026",
+   "members": true
+  },
+  {
+   "n": "191",
+   "name": "Rag and Bone Man III",
+   "difficulty": "Experienced",
+   "length": "Medium",
+   "qp": 3,
+   "series": "Rag and Bone Man, #3",
+   "released": "18 November 2026",
+   "members": true
+  },
+  {
+   "n": "192",
+   "name": "The Graveyard",
+   "difficulty": "Master",
+   "length": "Medium",
+   "qp": 3,
+   "series": "Fremennik, #5",
+   "released": "25 November 2026",
+   "members": true
+  }
+ ],
+ "miniquests": [
+  {
+   "name": "Alfred Grimhand's Barcrawl",
+   "difficulty": "Novice",
+   "length": "Medium",
+   "series": null,
+   "released": "25 March 2002"
+  },
+  {
+   "name": "Barbarian Training",
+   "difficulty": "Experienced",
+   "length": "Medium",
+   "series": null,
+   "released": "3 July 2007"
+  },
+  {
+   "name": "Bear Your Soul",
+   "difficulty": "Intermediate",
+   "length": "Short",
+   "series": "Great Kourend",
+   "released": "19 May 2016"
+  },
+  {
+   "name": "Curse of the Empty Lord",
+   "difficulty": "Experienced",
+   "length": "Medium",
+   "series": "Mahjarrat, #8",
+   "released": "26 July 2005"
+  },
+  {
+   "name": "The Enchanted Key",
+   "difficulty": "Intermediate",
+   "length": "Medium",
+   "series": null,
+   "released": "22 November 2005"
+  },
+  {
+   "name": "Enter the Abyss",
+   "difficulty": "Intermediate",
+   "length": "Very Short",
+   "series": "Order of Wizards, #2",
+   "released": "13 June 2005"
+  },
+  {
+   "name": "Family Pest",
+   "difficulty": "Intermediate",
+   "length": "Short",
+   "series": null,
+   "released": "1 September 2016"
+  },
+  {
+   "name": "The Fractured Archive",
+   "difficulty": "Grandmaster",
+   "length": "Medium",
+   "series": null,
+   "released": "20 October 2026"
+  },
+  {
+   "name": "The Frozen Door",
+   "difficulty": "Master",
+   "length": "Short",
+   "series": null,
+   "released": "16 December 2021"
+  },
+  {
+   "name": "The General's Shadow",
+   "difficulty": "Experienced",
+   "length": "Medium",
+   "series": "Mahjarrat, #9",
+   "released": "12 February 2007"
+  },
+  {
+   "name": "His Faithful Servants",
+   "difficulty": "Experienced",
+   "length": "Very Short",
+   "series": "Mahjarrat, #12",
+   "released": "14 June 2023"
+  },
+  {
+   "name": "Hopespear's Will",
+   "difficulty": "Master",
+   "length": "Short",
+   "series": null,
+   "released": "9 February 2022"
+  },
+  {
+   "name": "In Search of Knowledge",
+   "difficulty": "Experienced",
+   "length": "Medium",
+   "series": null,
+   "released": "4 July 2019"
+  },
+  {
+   "name": "Into the Tombs",
+   "difficulty": "Master",
+   "length": "Medium",
+   "series": "Kharidian, #5",
+   "released": "24 August 2022"
+  },
+  {
+   "name": "Lair of Tarn Razorlor",
+   "difficulty": "Experienced",
+   "length": "Medium",
+   "series": null,
+   "released": "22 January 2007"
+  },
+  {
+   "name": "Mage Arena I",
+   "difficulty": "Experienced",
+   "length": "Short",
+   "series": null,
+   "released": "22 September 2003"
+  },
+  {
+   "name": "Mage Arena II",
+   "difficulty": "Master",
+   "length": "Medium",
+   "series": null,
+   "released": "23 November 2017"
+  },
+  {
+   "name": "Skippy and the Mogres",
+   "difficulty": "Novice",
+   "length": "Very Short",
+   "series": null,
+   "released": "24 October 2005"
+  },
+  {
+   "name": "Vale Totems",
+   "difficulty": "Novice",
+   "length": "Very Short",
+   "series": null,
+   "released": "23 July 2025"
+  }
+ ]
+}

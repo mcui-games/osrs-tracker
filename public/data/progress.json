@@ -1,0 +1,9 @@
+{
+  "note": "Your own quest and diary completions. Fill from screenshots; leave a list empty until it's recorded.",
+  "questsRecorded": false,
+  "questsDone": [],
+  "questsStarted": [],
+  "miniquestsDone": [],
+  "diariesRecorded": false,
+  "diaries": {}
+}
