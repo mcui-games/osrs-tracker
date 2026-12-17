@@ -1,1 +1,383 @@
-{"player":"MSway","asOf":null,"skills":[],"activities":[]}
+{
+ "player": "MSway",
+ "asOf": "2026-12-17",
+ "skills": [
+  {
+   "name": "Overall",
+   "level": 1925,
+   "xp": 145684889,
+   "rank": 708916
+  },
+  {
+   "name": "Attack",
+   "level": 99,
+   "xp": 13430078,
+   "rank": 397413
+  },
+  {
+   "name": "Defence",
+   "level": 97,
+   "xp": 11768869,
+   "rank": 499059
+  },
+  {
+   "name": "Strength",
+   "level": 99,
+   "xp": 23288070,
+   "rank": 224310
+  },
+  {
+   "name": "Hitpoints",
+   "level": 99,
+   "xp": 26789876,
+   "rank": 316183
+  },
+  {
+   "name": "Ranged",
+   "level": 99,
+   "xp": 24597454,
+   "rank": 281531
+  },
+  {
+   "name": "Prayer",
+   "level": 83,
+   "xp": 2732230,
+   "rank": 542228
+  },
+  {
+   "name": "Magic",
+   "level": 94,
+   "xp": 8151044,
+   "rank": 893442
+  },
+  {
+   "name": "Cooking",
+   "level": 72,
+   "xp": 900236,
+   "rank": 1509393
+  },
+  {
+   "name": "Woodcutting",
+   "level": 71,
+   "xp": 846256,
+   "rank": 1592318
+  },
+  {
+   "name": "Fletching",
+   "level": 71,
+   "xp": 879540,
+   "rank": 1320319
+  },
+  {
+   "name": "Fishing",
+   "level": 63,
+   "xp": 401224,
+   "rank": 1972774
+  },
+  {
+   "name": "Firemaking",
+   "level": 76,
+   "xp": 1451286,
+   "rank": 1303092
+  },
+  {
+   "name": "Crafting",
+   "level": 82,
+   "xp": 2427221,
+   "rank": 697934
+  },
+  {
+   "name": "Smithing",
+   "level": 72,
+   "xp": 899459,
+   "rank": 1161621
+  },
+  {
+   "name": "Mining",
+   "level": 71,
+   "xp": 838558,
+   "rank": 1476968
+  },
+  {
+   "name": "Herblore",
+   "level": 72,
+   "xp": 941964,
+   "rank": 934520
+  },
+  {
+   "name": "Agility",
+   "level": 70,
+   "xp": 786975,
+   "rank": 1396962
+  },
+  {
+   "name": "Thieving",
+   "level": 72,
+   "xp": 980464,
+   "rank": 1090488
+  },
+  {
+   "name": "Slayer",
+   "level": 99,
+   "xp": 15665041,
+   "rank": 141134
+  },
+  {
+   "name": "Farming",
+   "level": 85,
+   "xp": 3293003,
+   "rank": 776682
+  },
+  {
+   "name": "Runecraft",
+   "level": 63,
+   "xp": 384153,
+   "rank": 1011216
+  },
+  {
+   "name": "Hunter",
+   "level": 71,
+   "xp": 886060,
+   "rank": 1060108
+  },
+  {
+   "name": "Construction",
+   "level": 84,
+   "xp": 3024627,
+   "rank": 471404
+  },
+  {
+   "name": "Sailing",
+   "level": 61,
+   "xp": 321201,
+   "rank": 526092
+  }
+ ],
+ "activities": [
+  {
+   "name": "Clue Scrolls (all)",
+   "score": 124,
+   "rank": 536834
+  },
+  {
+   "name": "Clue Scrolls (beginner)",
+   "score": 12,
+   "rank": 544029
+  },
+  {
+   "name": "Clue Scrolls (easy)",
+   "score": 12,
+   "rank": 597812
+  },
+  {
+   "name": "Clue Scrolls (medium)",
+   "score": 77,
+   "rank": 256402
+  },
+  {
+   "name": "Clue Scrolls (hard)",
+   "score": 18,
+   "rank": 758323
+  },
+  {
+   "name": "Clue Scrolls (elite)",
+   "score": 5,
+   "rank": 543530
+  },
+  {
+   "name": "PvP Arena - Rank",
+   "score": 2500,
+   "rank": -1
+  },
+  {
+   "name": "Collections Logged",
+   "score": 314,
+   "rank": -1
+  },
+  {
+   "name": "Abyssal Sire",
+   "score": 1698,
+   "rank": 10961
+  },
+  {
+   "name": "Alchemical Hydra",
+   "score": 565,
+   "rank": 151902
+  },
+  {
+   "name": "Amoxliatl",
+   "score": 20,
+   "rank": 294238
+  },
+  {
+   "name": "Araxxor",
+   "score": 1033,
+   "rank": 53138
+  },
+  {
+   "name": "Barrows Chests",
+   "score": 619,
+   "rank": 85925
+  },
+  {
+   "name": "Brutus",
+   "score": 1019,
+   "rank": 57970
+  },
+  {
+   "name": "Bryophyta",
+   "score": 5,
+   "rank": 458936
+  },
+  {
+   "name": "Cerberus",
+   "score": 2605,
+   "rank": 16019
+  },
+  {
+   "name": "Crazy Archaeologist",
+   "score": 25,
+   "rank": 450553
+  },
+  {
+   "name": "Dagannoth Rex",
+   "score": 8,
+   "rank": 752080
+  },
+  {
+   "name": "Dagannoth Supreme",
+   "score": 2,
+   "rank": -1
+  },
+  {
+   "name": "Deranged Archaeologist",
+   "score": 61,
+   "rank": 49235
+  },
+  {
+   "name": "Duke Sucellus",
+   "score": 1,
+   "rank": -1
+  },
+  {
+   "name": "Giant Mole",
+   "score": 33,
+   "rank": 465353
+  },
+  {
+   "name": "Grotesque Guardians",
+   "score": 16,
+   "rank": 434654
+  },
+  {
+   "name": "Hespori",
+   "score": 28,
+   "rank": 477082
+  },
+  {
+   "name": "Kalphite Queen",
+   "score": 1,
+   "rank": -1
+  },
+  {
+   "name": "King Black Dragon",
+   "score": 25,
+   "rank": 644729
+  },
+  {
+   "name": "Kraken",
+   "score": 341,
+   "rank": 491022
+  },
+  {
+   "name": "Lunar Chests",
+   "score": 608,
+   "rank": 3242
+  },
+  {
+   "name": "Obor",
+   "score": 39,
+   "rank": 42299
+  },
+  {
+   "name": "Phantom Muspah",
+   "score": 214,
+   "rank": 92918
+  },
+  {
+   "name": "Sarachnis",
+   "score": 185,
+   "rank": 119952
+  },
+  {
+   "name": "Scurrius",
+   "score": 13,
+   "rank": 524070
+  },
+  {
+   "name": "Shellbane Gryphon",
+   "score": 50,
+   "rank": 179595
+  },
+  {
+   "name": "Skotizo",
+   "score": 14,
+   "rank": 454313
+  },
+  {
+   "name": "Tempoross",
+   "score": 10,
+   "rank": 1112467
+  },
+  {
+   "name": "The Hueycoatl",
+   "score": 9,
+   "rank": 369168
+  },
+  {
+   "name": "The Leviathan",
+   "score": 1,
+   "rank": -1
+  },
+  {
+   "name": "The Royal Titans",
+   "score": 167,
+   "rank": 199335
+  },
+  {
+   "name": "The Whisperer",
+   "score": 1,
+   "rank": -1
+  },
+  {
+   "name": "Thermonuclear Smoke Devil",
+   "score": 360,
+   "rank": 183772
+  },
+  {
+   "name": "TzTok-Jad",
+   "score": 1,
+   "rank": -1
+  },
+  {
+   "name": "Vardorvis",
+   "score": 1,
+   "rank": -1
+  },
+  {
+   "name": "Vorkath",
+   "score": 295,
+   "rank": 311516
+  },
+  {
+   "name": "Wintertodt",
+   "score": 32,
+   "rank": 1538490
+  },
+  {
+   "name": "Zulrah",
+   "score": 931,
+   "rank": 152354
+  }
+ ]
+}

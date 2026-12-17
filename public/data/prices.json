@@ -1,1 +1,348 @@
-{"asOf":null,"items":{}}
+{
+ "asOf": "2026-12-17",
+ "source": "OSRS Wiki real-time prices",
+ "items": {
+  "385": {
+   "name": "Shark",
+   "high": 745,
+   "low": 744,
+   "highalch": 102
+  },
+  "554": {
+   "name": "Fire rune",
+   "high": 5,
+   "low": 5,
+   "highalch": 2
+  },
+  "555": {
+   "name": "Water rune",
+   "high": 6,
+   "low": 5,
+   "highalch": 2
+  },
+  "556": {
+   "name": "Air rune",
+   "high": 6,
+   "low": 5,
+   "highalch": 2
+  },
+  "557": {
+   "name": "Earth rune",
+   "high": 6,
+   "low": 4,
+   "highalch": 2
+  },
+  "560": {
+   "name": "Death rune",
+   "high": 218,
+   "low": 214,
+   "highalch": 108
+  },
+  "561": {
+   "name": "Nature rune",
+   "high": 142,
+   "low": 140,
+   "highalch": 108
+  },
+  "562": {
+   "name": "Chaos rune",
+   "high": 106,
+   "low": 102,
+   "highalch": 54
+  },
+  "563": {
+   "name": "Law rune",
+   "high": 118,
+   "low": 116,
+   "highalch": 144
+  },
+  "564": {
+   "name": "Cosmic rune",
+   "high": 116,
+   "low": 112,
+   "highalch": 30
+  },
+  "565": {
+   "name": "Blood rune",
+   "high": 297,
+   "low": 293,
+   "highalch": 240
+  },
+  "566": {
+   "name": "Soul rune",
+   "high": 329,
+   "low": 320,
+   "highalch": 180
+  },
+  "590": {
+   "name": "Tinderbox",
+   "high": 150,
+   "low": 120,
+   "highalch": 1
+  },
+  "946": {
+   "name": "Knife",
+   "high": 100,
+   "low": 99,
+   "highalch": 3
+  },
+  "952": {
+   "name": "Spade",
+   "high": 220,
+   "low": 200,
+   "highalch": 1
+  },
+  "954": {
+   "name": "Rope",
+   "high": 99,
+   "low": 97,
+   "highalch": 10
+  },
+  "1755": {
+   "name": "Chisel",
+   "high": 100,
+   "low": 79,
+   "highalch": 1
+  },
+  "2347": {
+   "name": "Hammer",
+   "high": 220,
+   "low": 201,
+   "highalch": 1
+  },
+  "2434": {
+   "name": "Prayer potion(4)",
+   "high": 8040,
+   "low": 7986,
+   "highalch": 114
+  },
+  "3144": {
+   "name": "Cooked karambwan",
+   "high": 313,
+   "low": 304,
+   "highalch": 150
+  },
+  "4151": {
+   "name": "Abyssal whip",
+   "high": 762598,
+   "low": 761583,
+   "highalch": 72000
+  },
+  "4170": {
+   "name": "Slayer's staff",
+   "high": 22960,
+   "low": 21081,
+   "highalch": 12600
+  },
+  "5325": {
+   "name": "Gardening trowel",
+   "high": 300,
+   "low": 280,
+   "highalch": 7
+  },
+  "5341": {
+   "name": "Rake",
+   "high": 300,
+   "low": 275,
+   "highalch": 3
+  },
+  "5354": {
+   "name": "Filled plant pot",
+   "high": 4,
+   "low": 3,
+   "highalch": 1
+  },
+  "6306": {
+   "name": "Trading sticks",
+   "high": 5,
+   "low": 4,
+   "highalch": 1
+  },
+  "6705": {
+   "name": "Potato with cheese",
+   "high": 294,
+   "low": 284,
+   "highalch": 4
+  },
+  "7218": {
+   "name": "Summer pie",
+   "high": 1919,
+   "low": 1895,
+   "highalch": 84
+  },
+  "8013": {
+   "name": "Teleport to house (tablet)",
+   "high": 738,
+   "low": 732,
+   "highalch": 1
+  },
+  "9075": {
+   "name": "Astral rune",
+   "high": 140,
+   "low": 138,
+   "highalch": 30
+  },
+  "11787": {
+   "name": "Steam battlestaff",
+   "high": 47760,
+   "low": 27000,
+   "highalch": 10200
+  },
+  "12002": {
+   "name": "Occult necklace",
+   "high": 314000,
+   "low": 308138,
+   "highalch": 27000
+  },
+  "12934": {
+   "name": "Zulrah's scales",
+   "high": 126,
+   "low": 122,
+   "highalch": 12
+  },
+  "19547": {
+   "name": "Necklace of anguish",
+   "high": 17083046,
+   "low": 16814620,
+   "highalch": 121200
+  },
+  "21018": {
+   "name": "Ancestral hat",
+   "high": 35897558,
+   "low": 35121978,
+   "highalch": 27000
+  },
+  "21021": {
+   "name": "Ancestral robe top",
+   "high": 92257890,
+   "low": 91500000,
+   "highalch": 72000
+  },
+  "21024": {
+   "name": "Ancestral robe bottom",
+   "high": 59591180,
+   "low": 57706204,
+   "highalch": 48000
+  },
+  "21177": {
+   "name": "Expeditious bracelet",
+   "high": 1345,
+   "low": 1134,
+   "highalch": 690
+  },
+  "21326": {
+   "name": "Amethyst arrow",
+   "high": 131,
+   "low": 130,
+   "highalch": 294
+  },
+  "23685": {
+   "name": "Divine super combat potion(4)",
+   "high": 16632,
+   "low": 16380,
+   "highalch": 150
+  },
+  "23733": {
+   "name": "Divine ranging potion(4)",
+   "high": 7267,
+   "low": 7256,
+   "highalch": 150
+  },
+  "25849": {
+   "name": "Amethyst dart",
+   "high": 180,
+   "low": 175,
+   "highalch": 240
+  },
+  "25985": {
+   "name": "Elidinis' ward",
+   "high": 3349000,
+   "low": 3249644,
+   "highalch": 3000000
+  },
+  "26219": {
+   "name": "Osmumten's fang",
+   "high": 13599731,
+   "low": 13350000,
+   "highalch": 600000
+  },
+  "26235": {
+   "name": "Zaryte vambraces",
+   "high": 91034255,
+   "low": 89213570,
+   "highalch": 120000
+  },
+  "26382": {
+   "name": "Torva full helm",
+   "high": 173749066,
+   "low": 170067999,
+   "highalch": 120000
+  },
+  "26384": {
+   "name": "Torva platebody",
+   "high": 145429369,
+   "low": 144000000,
+   "highalch": 360000
+  },
+  "26386": {
+   "name": "Torva platelegs",
+   "high": 93574191,
+   "low": 92501990,
+   "highalch": 240000
+  },
+  "27235": {
+   "name": "Masori mask (f)",
+   "high": 24580000,
+   "low": 23750000,
+   "highalch": 540000
+  },
+  "27238": {
+   "name": "Masori body (f)",
+   "high": 89040789,
+   "low": 87875602,
+   "highalch": 960000
+  },
+  "27241": {
+   "name": "Masori chaps (f)",
+   "high": 60300000,
+   "low": 59598398,
+   "highalch": 780000
+  },
+  "28217": {
+   "name": "Dragon felling axe",
+   "high": 1996783,
+   "low": 1876024,
+   "highalch": 33000
+  },
+  "28307": {
+   "name": "Ultor ring",
+   "high": 97809972,
+   "low": 96990495,
+   "highalch": 84000
+  },
+  "28310": {
+   "name": "Venator ring",
+   "high": 60503024,
+   "low": 59800000,
+   "highalch": 84000
+  },
+  "28313": {
+   "name": "Magus ring",
+   "high": 21450000,
+   "low": 21269940,
+   "highalch": 84000
+  },
+  "29801": {
+   "name": "Amulet of rancour",
+   "high": 46226675,
+   "low": 45300000,
+   "highalch": 240000
+  },
+  "31106": {
+   "name": "Confliction gauntlets",
+   "high": 57150000,
+   "low": 57042130,
+   "highalch": 240000
+  }
+ }
+}
