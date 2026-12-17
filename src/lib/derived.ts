@@ -22,12 +22,13 @@ export function unitPrice(id: number, prices: Prices): number | null {
   return p.high ?? p.low ?? null;
 }
 
-export interface ValuedItem { id: number; name: string; qty: number; each: number | null; total: number | null }
+export interface ValuedItem { id: number; name: string; qty: number; each: number | null; total: number | null; via?: string }
 
 export function valueBank(bank: Bank, prices: Prices) {
   const items: ValuedItem[] = bank.items.map((i) => {
     const each = unitPrice(i.id, prices);
-    return { ...i, each, total: each === null ? null : each * i.qty };
+    const via = prices.items[i.id]?.via;
+    return { ...i, each, total: each === null ? null : each * i.qty, ...(via ? { via } : {}) };
   });
   const priced = items.filter((i) => i.total !== null);
   const total = priced.reduce((s, i) => s + (i.total ?? 0), 0);
@@ -53,3 +54,35 @@ export function questState(d: AllData, name: string): QuestState {
   if (d.progress.questsStarted.has(name)) return 'started';
   return 'todo';
 }
+
+/** Combat level with the decimal the game now shows (e.g. 123.6). */
+export function combatExact(s: Stats): number | null {
+  if (skillsOnly(s).length === 0) return null;
+  const base = 0.25 * (lvl(s, 'Defence') + Math.max(10, lvl(s, 'Hitpoints')) + Math.floor(lvl(s, 'Prayer') / 2));
+  const best = Math.max(0.325 * (lvl(s, 'Attack') + lvl(s, 'Strength')), 0.325 * Math.floor(1.5 * lvl(s, 'Ranged')), 0.325 * Math.floor(1.5 * lvl(s, 'Magic')));
+  return Math.floor((base + best) * 10 + 1e-9) / 10;
+}
+
+export function diaryTotals(d: AllData) {
+  const areas = Object.values(d.progress.diaries);
+  const tiers = areas.reduce((s, a) => s + a.tiers, 0);
+  const withTasks = areas.filter((a) => a.tasks !== null && a.total !== null);
+  return {
+    tiers,
+    maxTiers: d.diaries.areas.length * 4,
+    fullAreas: areas.filter((a) => a.tiers >= 4).length,
+    tasks: withTasks.reduce((s, a) => s + (a.tasks ?? 0), 0),
+    total: withTasks.length === d.diaries.areas.length ? withTasks.reduce((s, a) => s + (a.total ?? 0), 0) : 0,
+  };
+}
+
+export function miniquestState(d: AllData, name: string): QuestState {
+  if (!d.progress.questsRecorded) return 'unknown';
+  if (d.progress.miniquestsDone.has(name)) return 'done';
+  if (d.progress.miniquestsStarted.has(name)) return 'started';
+  return 'todo';
+}
+
+/** Quests still open, in list order. */
+export const questsLeft = (d: AllData): Quest[] =>
+  d.progress.questsRecorded ? mainQuests(d).filter((q) => !d.progress.questsDone.has(q.name)) : [];

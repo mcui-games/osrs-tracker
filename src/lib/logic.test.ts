@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { readBank, readDiaries, readPrices, readProgress, readQuests, readStats, type AllData } from './data';
-import { combat, questPoints, questState, valueBank } from './derived';
+import { combat, combatExact, diaryTotals, miniquestState, questPoints, questsLeft, questState, valueBank } from './derived';
 import { gp } from './format';
 import { combatLevel, levelForXp, nextLevel, XP_TABLE } from './osrs';
 
@@ -69,6 +69,27 @@ describe('quests', () => {
     expect(questState(d, "Cook's Assistant")).toBe('done');
     expect(questState(d, 'Demon Slayer')).toBe('todo');
     expect(questPoints(d).earned).toBe(3);
+  });
+});
+
+describe('your recorded progress', () => {
+  const diaries = readDiaries(file('diaries'));
+  const d: AllData = {
+    stats: readStats(file('stats')), bank: readBank(file('bank')), prices: readPrices(file('prices')), history: [],
+    quests: readQuests(file('quests')), progress: readProgress(file('progress'), diaries.areas), diaries,
+  };
+  it('matches the in-game summary: 182/192 quests and 400/492 diary tasks', () => {
+    expect(questPoints(d).doneCount).toBe(182);
+    expect(questsLeft(d)).toHaveLength(10);
+    expect(diaryTotals(d)).toMatchObject({ tasks: 400, total: 492, tiers: 33 });
+    expect(miniquestState(d, 'The Frozen Door')).toBe('started');
+    expect(miniquestState(d, 'Into the Tombs')).toBe('todo');
+  });
+  it('shows combat level with the decimal, like the game (123.6)', () => {
+    expect(combatExact(d.stats)).toBe(123.6);
+  });
+  it('still reads an old-style diary entry (just a tier count)', () => {
+    expect(readProgress({ diaries: { Varrock: 2 } }, ['Varrock']).diaries.Varrock).toEqual({ tiers: 2, tasks: null, total: null });
   });
 });
 

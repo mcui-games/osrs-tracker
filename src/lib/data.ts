@@ -10,7 +10,7 @@ export interface Stats { asOf: string | null; skills: Skill[]; activities: Activ
 export interface BankItem { id: number; name: string; qty: number }
 export interface Bank { asOf: string | null; items: BankItem[] }
 
-export interface Price { name: string; high: number | null; low: number | null; highalch: number | null }
+export interface Price { name: string; high: number | null; low: number | null; highalch: number | null; via?: string }
 export interface Prices { asOf: string | null; items: Record<number, Price> }
 
 export interface HistoryPoint { date: string; value: number }
@@ -22,9 +22,14 @@ export interface Quest {
 export interface Miniquest { name: string; difficulty: string; length: string; series: string | null; released: string }
 export interface QuestList { quests: Quest[]; miniquests: Miniquest[] }
 
+export interface DiaryArea { tiers: number; tasks: number | null; total: number | null }
+export interface Counter { done: number; total: number }
 export interface Progress {
-  questsRecorded: boolean; questsDone: Set<string>; questsStarted: Set<string>; miniquestsDone: Set<string>;
-  diariesRecorded: boolean; diaries: Record<string, number>; // area -> tiers done (0..4)
+  asOf: string | null;
+  questsRecorded: boolean; questsDone: Set<string>; questsStarted: Set<string>;
+  miniquestsDone: Set<string>; miniquestsStarted: Set<string>;
+  diariesRecorded: boolean; diaries: Record<string, DiaryArea>;
+  combatTasks: Counter | null; collectionLog: Counter | null;
 }
 export interface Diaries { tiers: string[]; areas: string[] }
 
@@ -70,7 +75,8 @@ export function readPrices(raw: unknown): Prices {
     for (const [k, v] of Object.entries(r.items).slice(0, 5000)) {
       const id = Number(k);
       if (!Number.isInteger(id) || !isRec(v)) continue;
-      items[id] = { name: str(v.name, 80), high: nat(v.high), low: nat(v.low), highalch: nat(v.highalch) };
+      const via = str(v.via, 80);
+      items[id] = { name: str(v.name, 80), high: nat(v.high), low: nat(v.low), highalch: nat(v.highalch), ...(via ? { via } : {}) };
     }
   }
   return { asOf: date(r.asOf), items };
@@ -106,19 +112,33 @@ export function readQuests(raw: unknown): QuestList {
   return { quests, miniquests };
 }
 
+const counter = (v: unknown): Counter | null => {
+  if (!isRec(v)) return null;
+  const done = nat(v.done), total = nat(v.total);
+  return done !== null && total ? { done: Math.min(done, total), total } : null;
+};
+
 export function readProgress(raw: unknown, areas: string[]): Progress {
   const r = isRec(raw) ? raw : {};
-  const diaries: Record<string, number> = {};
+  const diaries: Record<string, DiaryArea> = {};
   if (isRec(r.diaries)) {
     for (const a of areas) {
-      const v = nat(r.diaries[a]);
-      if (v !== null) diaries[a] = Math.min(4, Math.floor(v));
+      const v = r.diaries[a];
+      // Older files stored just the number of tiers done.
+      const tiers = nat(isRec(v) ? v.tiers : v);
+      if (tiers === null) continue;
+      const tasks = isRec(v) ? nat(v.tasks) : null, total = isRec(v) ? nat(v.total) : null;
+      diaries[a] = { tiers: Math.min(4, Math.floor(tiers)), tasks, total: total && tasks !== null && tasks <= total ? total : null };
     }
   }
+  const account = isRec(r.account) ? r.account : {};
   return {
+    asOf: date(r.asOf),
     questsRecorded: r.questsRecorded === true,
-    questsDone: names(r.questsDone), questsStarted: names(r.questsStarted), miniquestsDone: names(r.miniquestsDone),
+    questsDone: names(r.questsDone), questsStarted: names(r.questsStarted),
+    miniquestsDone: names(r.miniquestsDone), miniquestsStarted: names(r.miniquestsStarted),
     diariesRecorded: r.diariesRecorded === true, diaries,
+    combatTasks: counter(account.combatTasks), collectionLog: counter(account.collectionLog),
   };
 }
 

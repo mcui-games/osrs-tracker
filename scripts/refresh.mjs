@@ -44,12 +44,34 @@ try {
     getJson('https://prices.runescape.wiki/api/v2/osrs/mapping'),
     getJson('https://prices.runescape.wiki/api/v2/osrs/latest'),
   ]);
+  const byId = new Map(mapping.map((m) => [m.id, m]));
+  const byName = new Map(mapping.map((m) => [String(m.name).toLowerCase(), m]));
+  const priced = (m) => {
+    const p = latest.data?.[m.id];
+    return p && (p.high || p.low) ? p : null;
+  };
+  // Charged, imbued, degraded or upgraded items often have no GE price of their own. Fall back to
+  // the version that does trade: the same name, then "(uncharged)"/"(empty)", then the name with
+  // its suffixes removed. Every substitution is logged so it can be checked.
+  const fallbacks = (name) => {
+    const bare = name.replace(/\s*\([^()]*\)/g, '').trim();
+    const noNum = name.replace(/\s+\d+$/, '').trim();
+    return [...new Set([name, `${name} (uncharged)`, `${name} (empty)`, bare, `${bare} (uncharged)`, `${bare} (empty)`, noNum])];
+  };
   const items = {};
-  for (const m of mapping) {
-    if (!ids.has(m.id)) continue;
-    const p = latest.data?.[m.id] ?? {};
-    items[m.id] = { name: String(m.name).slice(0, 80), high: int(p.high), low: int(p.low), highalch: int(m.highalch) };
+  const unpriced = [];
+  for (const b of bank.items) {
+    if (b.id === 995) continue;
+    let m = byId.get(b.id), via;
+    if (!m || !priced(m)) {
+      const alt = fallbacks(b.name).map((n) => byName.get(n.toLowerCase())).find((x) => x && priced(x));
+      if (alt) { m = alt; via = alt.name; console.log(`  ${b.name} -> priced as "${alt.name}" (${alt.id})`); }
+    }
+    const p = m ? priced(m) : null;
+    if (!m || !p) { unpriced.push(b.name); continue; }
+    items[b.id] = { name: b.name.slice(0, 80), high: int(p.high), low: int(p.low), highalch: int(m.highalch), ...(via ? { via: String(via).slice(0, 80) } : {}) };
   }
+  console.log(`  No GE price: ${unpriced.join(', ')}`);
   write('prices.json', { asOf: today, source: 'OSRS Wiki real-time prices', items });
 
   // Keep one bank value per day for the chart.

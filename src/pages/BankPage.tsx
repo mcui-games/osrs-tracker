@@ -62,7 +62,7 @@ export function BankPage({ d }: { d: AllData }) {
               <thead><tr><th>Item</th><th className="num">Qty</th><th className="num">Each</th><th className="num">Total</th></tr></thead>
               <tbody>
                 {rows.map((i) => (
-                  <tr key={i.id}><td>{i.name}</td><td className="num">{whole(i.qty)}</td><td className="num">{gp(i.each)}</td><td className="num gold">{gp(i.total)}</td></tr>
+                  <tr key={i.id}><td>{i.name}{i.via && <span className="muted small" title={`No GE price of its own; valued as ${i.via}`}> ≈ {i.via}</span>}</td><td className="num">{whole(i.qty)}</td><td className="num">{gp(i.each)}</td><td className="num gold">{gp(i.total)}</td></tr>
                 ))}
               </tbody>
             </table>

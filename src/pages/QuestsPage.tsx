@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { Panel } from '../components/ui';
 import type { AllData, Quest } from '../lib/data';
-import { questPoints, questState, type QuestState } from '../lib/derived';
+import { miniquestState, questPoints, questState, type QuestState } from '../lib/derived';
 
 type Filter = 'all' | 'todo' | 'done';
 const STATE_LABEL: Record<QuestState, string> = { done: 'Completed', started: 'In progress', todo: 'Not started', unknown: 'Not recorded' };
@@ -70,10 +70,10 @@ export function QuestsPage({ d }: { d: AllData }) {
       <Panel title="Miniquests" tone="scroll">
         <ul className="quests">
           {d.quests.miniquests.filter((m) => filter === 'all' || !d.progress.questsRecorded || (filter === 'done') === d.progress.miniquestsDone.has(m.name)).map((m) => {
-            const state: QuestState = !d.progress.questsRecorded ? 'unknown' : d.progress.miniquestsDone.has(m.name) ? 'done' : 'todo';
+            const state: QuestState = miniquestState(d, m.name);
             return (
               <li key={m.name} className={`quest quest--${state}`}>
-                <div className="quest-line"><span className="quest-name">{m.name}</span><span className="quest-meta">{m.difficulty} · {m.length}</span></div>
+                <div className="quest-line"><span className="quest-name" title={STATE_LABEL[state]}>{m.name}{state === 'started' && <span className="quest-tag"> · in progress</span>}</span><span className="quest-meta">{m.difficulty} · {m.length}</span></div>
               </li>
             );
           })}
