@@ -18,7 +18,7 @@
    "name": "Defence",
    "level": 97,
    "xp": 11768869,
-   "rank": 499062
+   "rank": 499065
   },
   {
    "name": "Strength",
@@ -48,7 +48,7 @@
    "name": "Magic",
    "level": 94,
    "xp": 8151044,
-   "rank": 893448
+   "rank": 893450
   },
   {
    "name": "Cooking",
@@ -60,7 +60,7 @@
    "name": "Woodcutting",
    "level": 71,
    "xp": 846256,
-   "rank": 1592325
+   "rank": 1592327
   },
   {
    "name": "Fletching",
@@ -72,7 +72,7 @@
    "name": "Fishing",
    "level": 63,
    "xp": 401224,
-   "rank": 1972779
+   "rank": 1972780
   },
   {
    "name": "Firemaking",
@@ -90,13 +90,13 @@
    "name": "Smithing",
    "level": 72,
    "xp": 899459,
-   "rank": 1161627
+   "rank": 1161629
   },
   {
    "name": "Mining",
    "level": 71,
    "xp": 838558,
-   "rank": 1476974
+   "rank": 1476976
   },
   {
    "name": "Herblore",
@@ -108,13 +108,13 @@
    "name": "Agility",
    "level": 70,
    "xp": 786975,
-   "rank": 1396970
+   "rank": 1396971
   },
   {
    "name": "Thieving",
    "level": 72,
    "xp": 980464,
-   "rank": 1090498
+   "rank": 1090499
   },
   {
    "name": "Slayer",
@@ -126,19 +126,19 @@
    "name": "Farming",
    "level": 85,
    "xp": 3293003,
-   "rank": 776683
+   "rank": 776685
   },
   {
    "name": "Runecraft",
    "level": 63,
    "xp": 384153,
-   "rank": 1011221
+   "rank": 1011222
   },
   {
    "name": "Hunter",
    "level": 71,
    "xp": 886060,
-   "rank": 1060112
+   "rank": 1060114
   },
   {
    "name": "Construction",
@@ -150,7 +150,7 @@
    "name": "Sailing",
    "level": 61,
    "xp": 321201,
-   "rank": 526102
+   "rank": 526105
   }
  ],
  "activities": [
@@ -172,7 +172,7 @@
   {
    "name": "Clue Scrolls (medium)",
    "score": 77,
-   "rank": 256404
+   "rank": 256405
   },
   {
    "name": "Clue Scrolls (hard)",
@@ -182,7 +182,7 @@
   {
    "name": "Clue Scrolls (elite)",
    "score": 5,
-   "rank": 543535
+   "rank": 543536
   },
   {
    "name": "PvP Arena - Rank",
@@ -212,7 +212,7 @@
   {
    "name": "Araxxor",
    "score": 1033,
-   "rank": 53139
+   "rank": 53140
   },
   {
    "name": "Barrows Chests",
@@ -262,7 +262,7 @@
   {
    "name": "Giant Mole",
    "score": 33,
-   "rank": 465359
+   "rank": 465360
   },
   {
    "name": "Grotesque Guardians",
@@ -272,7 +272,7 @@
   {
    "name": "Hespori",
    "score": 28,
-   "rank": 477084
+   "rank": 477085
   },
   {
    "name": "Kalphite Queen",
@@ -282,12 +282,12 @@
   {
    "name": "King Black Dragon",
    "score": 25,
-   "rank": 644732
+   "rank": 644733
   },
   {
    "name": "Kraken",
    "score": 341,
-   "rank": 491024
+   "rank": 491025
   },
   {
    "name": "Lunar Chests",
@@ -307,7 +307,7 @@
   {
    "name": "Sarachnis",
    "score": 185,
-   "rank": 119955
+   "rank": 119956
   },
   {
    "name": "Scurrius",
@@ -317,17 +317,17 @@
   {
    "name": "Shellbane Gryphon",
    "score": 50,
-   "rank": 179600
+   "rank": 179601
   },
   {
    "name": "Skotizo",
    "score": 14,
-   "rank": 454313
+   "rank": 454314
   },
   {
    "name": "Tempoross",
    "score": 10,
-   "rank": 1112472
+   "rank": 1112474
   },
   {
    "name": "The Hueycoatl",
